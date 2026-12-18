@@ -52,7 +52,14 @@ public:
 
     /// Primer contacto con la ECU (0100) y detección de protocolo (ATDPN).
     /// Rellena `supportedPids` con los mapas 01-20, 21-40 y 41-60.
+    /// Con protocolo automático, cada llamada prueba un candidato: búsqueda automática completa del ELM
+    /// (hasta 20 s, primero CAN y luego K-line) y después ISO 9141-2, KWP2000 lento y rápido de forma
+    /// explícita (los ELM327 clónicos suelen fallar la búsqueda automática en K-line). Cuando uno
+    /// responde, queda fijado.
     bool detect(bool supportedPids[256]);
+
+    /// Protocolo pedido en init (0 = automático) o el fijado tras una detección correcta.
+    uint8_t requestedProtocol() const { return requested_; }
 
     /// Lee un PID del modo 01 y devuelve sus bytes de datos.
     ElmResult readPid(uint8_t pid, std::vector<uint8_t>& data);
@@ -76,6 +83,8 @@ private:
     ElmTransport& t_;
     Clock& clock_;
     uint8_t protocol_ = 0;
+    uint8_t requested_ = 0;
+    uint8_t autoStep_ = 0;
     std::string version_;
 };
 

@@ -135,6 +135,90 @@ void test_ignition_off() {
     TEST_ASSERT_TRUE(obd.readBattery().has_value());
 }
 
+/// ELM327 simulado para la detección en K-line: responde según el protocolo seleccionado y
+/// tarda `autoSearchMs` en la búsqueda automática.
+class KlineElm : public ElmTransport {
+public:
+    KlineElm(FakeClock& c, bool autoWorks, uint32_t autoSearchMs) : clock_(c), autoWorks_(autoWorks), autoMs_(autoSearchMs) {}
+    bool connected() override { return true; }
+    void write(const std::string& s) override {
+        std::string cmd = s.substr(0, s.size() - 1);
+        sent.push_back(cmd);
+        std::string r;
+        if (cmd.rfind("ATSP", 0) == 0) {
+            proto_ = cmd[4] - '0';
+            r = "OK";
+        } else if (cmd == "ATZ") {
+            r = "ELM327 v2.1";
+        } else if (cmd == "ATDPN") {
+            r = proto_ == 0 ? "A3" : std::string(1, static_cast<char>('0' + proto_));
+        } else if (cmd == "0100") {
+            if (proto_ == 3 || (proto_ == 0 && autoWorks_)) {
+                readyAt_ = clock_.now + (proto_ == 0 ? autoMs_ : 3000);
+                r = proto_ == 0 ? "SEARCHING...\r4100BE1FB813" : "BUS INIT: ...OK\r4100BE1FB813";
+            } else {
+                readyAt_ = clock_.now + (proto_ == 0 ? autoMs_ : 3000);
+                r = proto_ == 0 ? "SEARCHING...\rUNABLE TO CONNECT" : "BUS INIT: ...ERROR";
+            }
+        } else {
+            r = "OK";
+        }
+        out_ = r + "\r\r>";
+        pos_ = 0;
+    }
+    int read() override {
+        if (clock_.now < readyAt_ || pos_ >= out_.size()) return -1;
+        return static_cast<unsigned char>(out_[pos_++]);
+    }
+    void flushInput() override { pos_ = out_.size(); }
+    std::vector<std::string> sent;
+
+private:
+    FakeClock& clock_;
+    bool autoWorks_;
+    uint32_t autoMs_;
+    int proto_ = 0;
+    uint32_t readyAt_ = 0;
+    std::string out_;
+    size_t pos_ = 0;
+};
+
+void test_kline_auto_search_is_slow() {
+    FakeClock clock;
+    KlineElm elm(clock, true, 15000);  // la búsqueda automática tarda 15 s (CAN primero)
+    ObdClient obd(elm, clock);
+    TEST_ASSERT_TRUE(obd.init(0));
+    bool sup[256];
+    TEST_ASSERT_TRUE(obd.detect(sup));
+    TEST_ASSERT_EQUAL_UINT8(3, obd.protocol());
+    TEST_ASSERT_EQUAL_UINT8(3, obd.requestedProtocol());
+    TEST_ASSERT_TRUE(sup[0x0C]);
+}
+
+void test_kline_clone_needs_explicit_protocol() {
+    FakeClock clock;
+    KlineElm elm(clock, false, 15000);  // clónico: la búsqueda automática nunca encuentra la ECU
+    ObdClient obd(elm, clock);
+    TEST_ASSERT_TRUE(obd.init(0));
+    bool sup[256];
+    TEST_ASSERT_FALSE(obd.detect(sup));  // intento 1: automático
+    TEST_ASSERT_TRUE(obd.detect(sup));   // intento 2: ISO 9141-2 explícito
+    TEST_ASSERT_EQUAL_UINT8(3, obd.protocol());
+    TEST_ASSERT_EQUAL_UINT8(3, obd.requestedProtocol());
+    for (const auto& c : elm.sent) TEST_ASSERT_TRUE_MESSAGE(isCommandAllowed(c), c.c_str());
+}
+
+void test_fixed_protocol_is_not_changed() {
+    FakeClock clock;
+    KlineElm elm(clock, false, 15000);
+    ObdClient obd(elm, clock);
+    TEST_ASSERT_TRUE(obd.init(5));  // elegido por el usuario: no se prueban otros
+    bool sup[256];
+    TEST_ASSERT_FALSE(obd.detect(sup));
+    TEST_ASSERT_FALSE(obd.detect(sup));
+    TEST_ASSERT_EQUAL_UINT8(5, obd.requestedProtocol());
+}
+
 int main() {
     UNITY_BEGIN();
     RUN_TEST(test_pid_vectors);
@@ -144,5 +228,8 @@ int main() {
     RUN_TEST(test_whitelist);
     RUN_TEST(test_client_against_fake_elm);
     RUN_TEST(test_ignition_off);
+    RUN_TEST(test_kline_auto_search_is_slow);
+    RUN_TEST(test_kline_clone_needs_explicit_protocol);
+    RUN_TEST(test_fixed_protocol_is_not_changed);
     return UNITY_END();
 }

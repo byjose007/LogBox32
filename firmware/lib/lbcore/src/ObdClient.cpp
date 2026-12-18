@@ -79,15 +79,27 @@ bool ObdClient::init(uint8_t protocol) {
     for (const char* c : {"ATE0", "ATL0", "ATS0", "ATH0", "ATAT1"}) {
         if (request(c, 1500).result == ElmResult::Timeout) return false;
     }
+    requested_ = protocol & 0xF;
+    autoStep_ = 0;
     char sp[8];
-    std::snprintf(sp, sizeof sp, "ATSP%X", protocol & 0xF);
+    std::snprintf(sp, sizeof sp, "ATSP%X", requested_);
     return request(sp, 1500).result != ElmResult::Timeout;
 }
 
 bool ObdClient::detect(bool supported[256]) {
     for (int i = 0; i < 256; ++i) supported[i] = false;
     // La primera petición en K-line incluye la inicialización a 5 baudios (hasta ~6 s).
-    ObdReply r = request("0100", 9000);
+    uint32_t timeout = 9000;
+    if (requested_ == 0) {
+        static const uint8_t kCandidates[] = {0, 3, 4, 5};  // automático, ISO 9141-2, KWP 5 baudios, KWP rápido
+        const uint8_t p = kCandidates[autoStep_ % sizeof kCandidates];
+        ++autoStep_;
+        char sp[8];
+        std::snprintf(sp, sizeof sp, "ATSP%X", p);
+        request(sp, 1500);
+        if (p == 0) timeout = 20000;  // la búsqueda completa recorre CAN antes de llegar a K-line
+    }
+    ObdReply r = request("0100", timeout);
     if (r.result != ElmResult::Ok || !parseSupported(r.raw, 0x00, supported)) return false;
     if (supported[0x20]) {
         ObdReply r2 = request("0120", 2000);
@@ -104,6 +116,13 @@ bool ObdClient::detect(bool supported[256]) {
         int v = std::isdigit(static_cast<unsigned char>(last)) ? last - '0'
                                                                 : std::toupper(static_cast<unsigned char>(last)) - 'A' + 10;
         protocol_ = static_cast<uint8_t>(v);
+    }
+    if (requested_ == 0 && protocol_ != 0) {
+        // Fija el protocolo encontrado: las siguientes reconexiones con la ECU son inmediatas.
+        char sp[8];
+        std::snprintf(sp, sizeof sp, "ATSP%X", protocol_ & 0xF);
+        request(sp, 1500);
+        requested_ = protocol_;
     }
     return true;
 }

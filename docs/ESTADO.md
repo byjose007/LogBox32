@@ -59,6 +59,7 @@
 | Factor k calibrado con el consumo estimado sin factor (k = 1) | Es lo que reproduce los vectores de `contract/tests/fuel`. |
 | Alertas puntuales (R-005, R-006, R-008) se guardan ya cerradas | Son avisos de un momento; en la salud cuentan 7 días (R-005/R-006) o mientras haya DTC confirmados (R-008). |
 | Codegen de TypeScript aplazado a la fase 2 | No hay consumidores TS hasta el backend y la web. |
+| Detección de protocolo: búsqueda automática con 20 s y, si falla, ISO 9141-2 / KWP2000 explícitos; el protocolo encontrado se guarda en NVS. Selector manual en Ajustes | Primera prueba en el RAV4: con 9 s la búsqueda automática (CAN primero) se cortaba antes de llegar a K-line y la app mostraba «Motor apagado» con el motor en marcha. |
 | iOS mínimo 16.0 | MapLibre exige al menos 15.5. |
 | Android `compileSdk` 37 para la app y todos los plugins; desugaring activado | flutter_local_notifications y permission_handler piden SDK 37; flutter_blue_plus 1.x compila contra 33 y sus dependencias AndroidX ya no lo admiten. |
 | El equipo de firma de iOS (`DEVELOPMENT_TEAM`) no se guarda en el repositorio | Es propio de cada desarrollador; se elige en Xcode → Runner → Signing & Capabilities. |

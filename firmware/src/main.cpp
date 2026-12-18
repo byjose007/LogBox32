@@ -405,7 +405,14 @@ void obdTask(void*) {
             }
             if (now - lastDetect >= 3000) {
                 lastDetect = millis();
+                const uint8_t tried = gObd.requestedProtocol();
                 if (gObd.detect(supported)) {
+                    if (gCfg.obdProto == 0 && gObd.requestedProtocol() != 0) {
+                        // Protocolo encontrado en automático: se guarda para conectar al instante la próxima vez.
+                        gCfg.obdProto = gObd.requestedProtocol();
+                        gCfg.save();
+                        Serial.printf("[obd] protocolo %u guardado\n", gCfg.obdProto);
+                    }
                     gEcuAwake = true;
                     lastValid = millis();
                     gSched.reset(supported);
@@ -414,6 +421,8 @@ void obdTask(void*) {
                     publishDeviceInfo();
                     checkDtcs();
                 } else {
+                    Serial.printf("[obd] la ECU no responde (protocolo %s)\n",
+                                  tried == 0 ? "automático/K-line" : String(tried).c_str());
                     pushReading(sig::RPM, false);
                 }
             }
