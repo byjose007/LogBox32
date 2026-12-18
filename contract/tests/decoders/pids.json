@@ -1,0 +1,266 @@
+{
+ "description": "Respuestas del ELM327 (ATE0 ATL0 ATS0 ATH0) a peticiones del modo 01 y su valor raw esperado (unidad de signals.yaml / scale). null = sin dato.",
+ "cases": [
+  {
+   "signal": "rpm",
+   "pid": "0C",
+   "response": "410C1AF8",
+   "raw": 1726
+  },
+  {
+   "signal": "rpm",
+   "pid": "0C",
+   "response": "41 0C 0B B8",
+   "raw": 750
+  },
+  {
+   "signal": "rpm",
+   "pid": "0C",
+   "response": "SEARCHING...\r410C0C80",
+   "raw": 800
+  },
+  {
+   "signal": "rpm",
+   "pid": "0C",
+   "response": "BUS INIT: ...OK\r410C0FA0",
+   "raw": 1000
+  },
+  {
+   "signal": "rpm",
+   "pid": "0C",
+   "response": "NO DATA",
+   "raw": null
+  },
+  {
+   "signal": "rpm",
+   "pid": "0C",
+   "response": "UNABLE TO CONNECT",
+   "raw": null
+  },
+  {
+   "signal": "rpm",
+   "pid": "0C",
+   "response": "?",
+   "raw": null
+  },
+  {
+   "signal": "rpm",
+   "pid": "0C",
+   "response": "7F0112",
+   "raw": null
+  },
+  {
+   "signal": "speed_kmh",
+   "pid": "0D",
+   "response": "410D3E",
+   "raw": 62
+  },
+  {
+   "signal": "coolant_c",
+   "pid": "05",
+   "response": "41057B",
+   "raw": 83
+  },
+  {
+   "signal": "coolant_c",
+   "pid": "05",
+   "response": "410500",
+   "raw": -40
+  },
+  {
+   "signal": "load_pct",
+   "pid": "04",
+   "response": "410480",
+   "raw": 50
+  },
+  {
+   "signal": "load_pct",
+   "pid": "04",
+   "response": "4104FF",
+   "raw": 100
+  },
+  {
+   "signal": "throttle_pct",
+   "pid": "11",
+   "response": "411133",
+   "raw": 20
+  },
+  {
+   "signal": "iat_c",
+   "pid": "0F",
+   "response": "410F46",
+   "raw": 30
+  },
+  {
+   "signal": "maf_gps",
+   "pid": "10",
+   "response": "41100190",
+   "raw": 400
+  },
+  {
+   "signal": "stft_b1_pct",
+   "pid": "06",
+   "response": "410680",
+   "raw": 0
+  },
+  {
+   "signal": "stft_b1_pct",
+   "pid": "06",
+   "response": "41068D",
+   "raw": 102
+  },
+  {
+   "signal": "stft_b1_pct",
+   "pid": "06",
+   "response": "410670",
+   "raw": -125
+  },
+  {
+   "signal": "ltft_b1_pct",
+   "pid": "07",
+   "response": "41079A",
+   "raw": 203
+  },
+  {
+   "signal": "timing_deg",
+   "pid": "0E",
+   "response": "410E94",
+   "raw": 100
+  },
+  {
+   "signal": "timing_deg",
+   "pid": "0E",
+   "response": "410E70",
+   "raw": -80
+  },
+  {
+   "signal": "o2_b1s1_v",
+   "pid": "14",
+   "response": "41145A80",
+   "raw": 450
+  },
+  {
+   "signal": "o2_b1s2_v",
+   "pid": "15",
+   "response": "4115A0FF",
+   "raw": 800
+  },
+  {
+   "signal": "map_kpa",
+   "pid": "0B",
+   "response": "410B21",
+   "raw": 33
+  },
+  {
+   "signal": "fuel_level_pct",
+   "pid": "2F",
+   "response": "412F80",
+   "raw": 50
+  },
+  {
+   "signal": "mil_on",
+   "pid": "01",
+   "response": "410182076500",
+   "raw": 1
+  },
+  {
+   "signal": "dtc_count",
+   "pid": "01",
+   "response": "410182076500",
+   "raw": 2
+  },
+  {
+   "signal": "mil_on",
+   "pid": "01",
+   "response": "410100076500",
+   "raw": 0
+  },
+  {
+   "signal": "run_time_s",
+   "pid": "1F",
+   "response": "411F012C",
+   "raw": 300
+  },
+  {
+   "signal": "dist_since_clear_km",
+   "pid": "31",
+   "response": "41310A28",
+   "raw": 2600
+  },
+  {
+   "signal": "baro_kpa",
+   "pid": "33",
+   "response": "41334C",
+   "raw": 76
+  },
+  {
+   "signal": "fuel_sys_status",
+   "pid": "03",
+   "response": "41030200",
+   "raw": 2
+  }
+ ],
+ "battery": [
+  {
+   "response": "12.6V",
+   "raw": 1260
+  },
+  {
+   "response": "14.12V",
+   "raw": 1412
+  },
+  {
+   "response": "9.8V",
+   "raw": 980
+  },
+  {
+   "response": "?",
+   "raw": null
+  }
+ ],
+ "supported": [
+  {
+   "response": "4100BE1FB813",
+   "base": 0,
+   "pids": [
+    "01",
+    "03",
+    "04",
+    "05",
+    "06",
+    "07",
+    "0C",
+    "0D",
+    "0E",
+    "0F",
+    "10",
+    "11",
+    "13",
+    "14",
+    "15",
+    "1C",
+    "1F",
+    "20"
+   ]
+  },
+  {
+   "response": "412080 06B011",
+   "base": 32,
+   "pids": [
+    "21",
+    "2E",
+    "2F",
+    "31",
+    "33",
+    "34",
+    "3C",
+    "40"
+   ]
+  },
+  {
+   "response": "NO DATA",
+   "base": 32,
+   "pids": []
+  }
+ ]
+}

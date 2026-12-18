@@ -1,0 +1,171 @@
+// Contrato BLE y MQTT (especificación §7.2). valor real = raw × escala de signals.yaml.
+// Cambios incompatibles prohibidos: solo se añaden campos con números nuevos.
+syntax = "proto3";
+package logbox.v1;
+
+message SignalValue {
+  uint32 id = 1;
+  sint32 raw = 2;
+}
+
+message LiveFrame {
+  uint32 seq = 1;        // monótono por equipo, persiste entre reinicios
+  uint64 epoch_ms = 2;   // 0 si el equipo aún no tiene hora
+  uint32 uptime_ms = 3;
+  repeated SignalValue values = 4;
+}
+
+// Catálogo de eventos (§7.5).
+enum EventType {
+  EVENT_UNKNOWN = 0;
+  TRIP_START = 1;
+  TRIP_END = 2;
+  ENGINE_START = 3;
+  HARSH_ACCEL = 4;
+  HARSH_BRAKE = 5;
+  OVERSPEED_START = 6;
+  OVERSPEED_END = 7;
+  COLD_HIGH_RPM = 8;
+  IDLE_LONG = 9;
+  DTC_NEW = 10;
+  DTC_CLEARED = 11;
+  MIL_ON = 12;
+  MIL_OFF = 13;
+  ALERT_RAISED = 14;
+  ALERT_CLEARED = 15;
+  LOW_BATTERY = 16;
+  POWER_LOSS = 17;
+  IMPACT = 18;
+  GEOFENCE_ENTER = 19;
+  GEOFENCE_EXIT = 20;
+  DEVICE_BOOT = 21;
+  FW_UPDATED = 22;
+}
+
+enum Severity {
+  INFO = 0;
+  LOW = 1;
+  MEDIUM = 2;
+  HIGH = 3;
+  CRITICAL = 4;
+}
+
+message Event {
+  uint32 seq = 1;
+  uint64 epoch_ms = 2;
+  EventType type = 3;
+  Severity severity = 4;
+  string rule_id = 5;                 // p. ej. "R-012" si lo generó una regla
+  repeated SignalValue snapshot = 6;
+  string detail = 7;                  // p. ej. "P0171,P0420"
+  uint32 uptime_ms = 8;
+}
+
+message Command {
+  uint32 id = 1;
+  enum Type {
+    PING = 0;
+    SET_TIME = 1;
+    READ_DTC = 2;
+    CLEAR_DTC = 3;
+    READ_FREEZE_FRAME = 4;
+    READ_READINESS = 5;
+    FETCH_LOG = 6;
+    ACK_LOG = 7;
+    SET_CONFIG = 8;
+    OTA_BEGIN = 9;
+    OTA_END = 10;
+    REBOOT = 11;
+    WIFI_PANEL = 12;
+  }
+  Type type = 2;
+  uint64 arg_u64 = 3;   // hora, seq desde la que descargar, etc.
+  bytes payload = 4;    // configuración o metadatos de OTA
+}
+
+enum Status {
+  OK = 0;
+  ERROR = 1;
+  NOT_SUPPORTED = 2;
+  BUSY = 3;
+  ECU_ASLEEP = 4;
+}
+
+message CommandResponse {
+  uint32 id = 1;
+  Status status = 2;
+  bytes payload = 3;
+  string message = 4;
+}
+
+// ---- Cargas útiles añadidas en la fase 1 (ESTADO.md, decisión D-003) ----
+
+// Contenido de la característica DeviceInfo.
+message DeviceInfo {
+  string device_id = 1;          // "lb-xxxxxx"
+  string fw_version = 2;
+  string hw_rev = 3;
+  uint32 obd_protocol = 4;       // número ATDPN (3 = ISO 9141-2, 4/5 = KWP2000…)
+  repeated uint32 supported_signals = 5;
+  bool elm_connected = 6;
+  bool ecu_awake = 7;
+  uint32 schema_version = 8;
+  string elm_version = 9;
+}
+
+// Payload de READ_DTC.
+message DtcCode {
+  string code = 1;               // "P0171"
+  enum Kind { STORED = 0; PENDING = 1; PERMANENT = 2; }
+  Kind kind = 2;
+}
+message DtcReport {
+  repeated DtcCode codes = 1;
+  bool mil_on = 2;
+}
+
+// Payload de READ_FREEZE_FRAME: valores del modo 02 trama 0.
+message FreezeFrame {
+  string dtc = 1;
+  repeated SignalValue values = 2;
+}
+
+// Payload de READ_READINESS: modo 01 PID 01 crudo (A, B, C, D).
+message Readiness {
+  bytes raw = 1;
+}
+
+// Payload de SET_CONFIG (claves NVS §8.7). Solo se aplican los campos presentes (has_*).
+message DeviceConfig {
+  optional string elm_name = 1;
+  optional string elm_mac = 2;
+  optional string elm_pin = 3;
+  optional uint32 obd_proto = 4;
+  optional uint32 temp_warn_c = 5;
+  optional uint32 temp_crit_c = 6;
+  optional uint32 speed_limit_kmh = 7;
+  optional uint32 log_interval_ms = 8;
+  optional bool buzzer = 9;
+}
+
+// Payload de OTA_BEGIN.
+message OtaBegin {
+  uint32 size = 1;
+  bytes sha256 = 2;              // 32 bytes
+  bytes signature = 3;           // ECDSA P-256 DER sobre sha256
+  string version = 4;
+}
+
+// Registro guardado en flash y enviado por LogData.
+message LogRecord {
+  oneof kind {
+    LiveFrame frame = 1;
+    Event event = 2;
+  }
+}
+
+// Una notificación de LogData: un registro y si es el último del tramo pedido.
+message LogChunk {
+  LogRecord record = 1;
+  bool last = 2;
+}

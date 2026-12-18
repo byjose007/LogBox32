@@ -1,0 +1,48 @@
+# Registro de señales (especificación §7.1). Fuente única.
+# valor real = raw × scale. Un ID nunca se reutiliza.
+# IDs 1–99 OBD, 100–199 posición, 200–299 calculadas, 300–399 sensores propios.
+# priority: high = cada ciclo, medium = 1 de cada 2, low = 1 de cada 5, event = por evento, trip = por viaje.
+# decode: fórmula del decodificador OBD (implementada a mano en cada lenguaje y verificada con
+#         contract/tests/decoders/*.json).
+schemaVersion: 1
+
+signals:
+  - { id: 1,  key: rpm,                 name_es: "Revoluciones del motor",                unit: rpm,    type: uint16, scale: 1,     pid: 0x0C, bytes: 2, decode: "(256*A+B)/4",        priority: high }
+  - { id: 2,  key: speed_kmh,           name_es: "Velocidad",                             unit: km/h,   type: uint8,  scale: 1,     pid: 0x0D, bytes: 1, decode: "A",                  priority: high }
+  - { id: 3,  key: coolant_c,           name_es: "Temperatura del refrigerante",          unit: °C,     type: int16,  scale: 1,     pid: 0x05, bytes: 1, decode: "A-40",               priority: medium }
+  - { id: 4,  key: load_pct,            name_es: "Carga calculada del motor",             unit: "%",    type: uint8,  scale: 1,     pid: 0x04, bytes: 1, decode: "A*100/255",          priority: high }
+  - { id: 5,  key: throttle_pct,        name_es: "Posición del acelerador",               unit: "%",    type: uint8,  scale: 1,     pid: 0x11, bytes: 1, decode: "A*100/255",          priority: high }
+  - { id: 6,  key: iat_c,               name_es: "Temperatura de admisión",               unit: °C,     type: int16,  scale: 1,     pid: 0x0F, bytes: 1, decode: "A-40",               priority: low }
+  - { id: 7,  key: maf_gps,             name_es: "Caudal de aire",                        unit: g/s,    type: uint16, scale: 0.01,  pid: 0x10, bytes: 2, decode: "256*A+B",            priority: high }
+  - { id: 8,  key: stft_b1_pct,         name_es: "Corrección de mezcla corta, banco 1",   unit: "%",    type: int16,  scale: 0.1,   pid: 0x06, bytes: 1, decode: "(A-128)*1000/128",   priority: medium }
+  - { id: 9,  key: ltft_b1_pct,         name_es: "Corrección de mezcla larga, banco 1",   unit: "%",    type: int16,  scale: 0.1,   pid: 0x07, bytes: 1, decode: "(A-128)*1000/128",   priority: low }
+  - { id: 10, key: timing_deg,          name_es: "Avance de encendido",                   unit: °,      type: int16,  scale: 0.1,   pid: 0x0E, bytes: 1, decode: "A*5-640",            priority: medium }
+  - { id: 11, key: o2_b1s1_v,           name_es: "Sonda lambda delantera",                unit: V,      type: uint16, scale: 0.001, pid: 0x14, bytes: 2, decode: "A*5",                priority: medium }
+  - { id: 12, key: o2_b1s2_v,           name_es: "Sonda lambda trasera",                  unit: V,      type: uint16, scale: 0.001, pid: 0x15, bytes: 2, decode: "A*5",                priority: low }
+  - { id: 13, key: map_kpa,             name_es: "Presión del colector",                  unit: kPa,    type: uint8,  scale: 1,     pid: 0x0B, bytes: 1, decode: "A",                  priority: high }
+  - { id: 14, key: fuel_level_pct,      name_es: "Nivel de combustible",                  unit: "%",    type: uint8,  scale: 1,     pid: 0x2F, bytes: 1, decode: "A*100/255",          priority: low }
+  - { id: 15, key: mil_on,              name_es: "Testigo check engine",                  unit: "0/1",  type: uint8,  scale: 1,     pid: 0x01, bytes: 4, decode: "A>>7",               priority: low }
+  - { id: 16, key: dtc_count,           name_es: "Códigos guardados",                     unit: n,      type: uint8,  scale: 1,     pid: 0x01, bytes: 4, decode: "A&0x7F",             priority: low }
+  - { id: 17, key: battery_v,           name_es: "Tensión de batería",                    unit: V,      type: uint16, scale: 0.01,  at: ATRV,            decode: "volts*100",          priority: medium }
+  - { id: 18, key: run_time_s,          name_es: "Tiempo desde el arranque",              unit: s,      type: uint16, scale: 1,     pid: 0x1F, bytes: 2, decode: "256*A+B",            priority: low }
+  - { id: 19, key: dist_since_clear_km, name_es: "Distancia desde el último borrado",     unit: km,     type: uint16, scale: 1,     pid: 0x31, bytes: 2, decode: "256*A+B",            priority: low }
+  - { id: 20, key: baro_kpa,            name_es: "Presión barométrica",                   unit: kPa,    type: uint8,  scale: 1,     pid: 0x33, bytes: 1, decode: "A",                  priority: low }
+  - { id: 21, key: fuel_sys_status,     name_es: "Estado del sistema de combustible",     unit: code,   type: uint8,  scale: 1,     pid: 0x03, bytes: 2, decode: "A",                  priority: low }
+
+  - { id: 100, key: lat,           name_es: "Latitud",              unit: °,    type: int32,  scale: 1.0e-7, source: gps, priority: event }
+  - { id: 101, key: lon,           name_es: "Longitud",             unit: °,    type: int32,  scale: 1.0e-7, source: gps, priority: event }
+  - { id: 102, key: gps_speed_kmh, name_es: "Velocidad GPS",        unit: km/h, type: uint16, scale: 0.1,    source: gps, priority: event }
+  - { id: 103, key: heading_deg,   name_es: "Rumbo",                unit: °,    type: uint16, scale: 1,      source: gps, priority: event }
+  - { id: 104, key: gps_acc_m,     name_es: "Precisión horizontal", unit: m,    type: uint16, scale: 0.1,    source: gps, priority: event }
+  - { id: 105, key: alt_m,         name_es: "Altitud",              unit: m,    type: int16,  scale: 1,      source: gps, priority: event }
+
+  - { id: 200, key: fuel_rate_lph, name_es: "Consumo instantáneo",       unit: L/h,    type: uint16, scale: 0.01, source: computed, priority: high }
+  - { id: 201, key: odometer_km,   name_es: "Odómetro estimado",         unit: km,     type: uint32, scale: 0.1,  source: computed, priority: trip }
+  - { id: 202, key: accel_kmhps,   name_es: "Aceleración longitudinal",  unit: km/h/s, type: int16,  scale: 0.1,  source: computed, priority: high }
+
+  - { id: 300, key: acc_x_mg, name_es: "Aceleración IMU X", unit: mg, type: int16, scale: 1, source: imu, priority: high }
+  - { id: 301, key: acc_y_mg, name_es: "Aceleración IMU Y", unit: mg, type: int16, scale: 1, source: imu, priority: high }
+  - { id: 302, key: acc_z_mg, name_es: "Aceleración IMU Z", unit: mg, type: int16, scale: 1, source: imu, priority: high }
+
+# Con el motor parado solo se leen estas señales (§7.1).
+engine_off_signals: [1, 3, 15, 16, 17]

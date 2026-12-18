@@ -1,0 +1,15 @@
+{
+  "description": "Respuestas del modo 03/07 con cabeceras desactivadas. protocol = número ATDPN (3 ISO 9141-2, 4 KWP 5 baudios, 5 KWP rápido, 6-9 CAN).",
+  "cases": [
+    { "protocol": 3, "mode": "03", "response": "4301710420 0000",           "codes": ["P0171", "P0420"] },
+    { "protocol": 3, "mode": "03", "response": "43017104200000",            "codes": ["P0171", "P0420"] },
+    { "protocol": 3, "mode": "03", "response": "430000000000 00",           "codes": [] },
+    { "protocol": 3, "mode": "03", "response": "NO DATA",                   "codes": [] },
+    { "protocol": 4, "mode": "03", "response": "43030004410171\r43C10000000000", "codes": ["P0300", "P0441", "P0171", "U0100"] },
+    { "protocol": 5, "mode": "07", "response": "47 01 33 00 00 00 00",      "codes": ["P0133"] },
+    { "protocol": 3, "mode": "03", "response": "43 41 23 81 11 00 00",      "codes": ["C0123", "B0111"] },
+    { "protocol": 6, "mode": "03", "response": "43020171 0420",             "codes": ["P0171", "P0420"] },
+    { "protocol": 6, "mode": "03", "response": "00A\r0:430401710420\r1:03000441000000", "codes": ["P0171", "P0420", "P0300", "P0441"] },
+    { "protocol": 6, "mode": "03", "response": "4300",                      "codes": [] }
+  ]
+}

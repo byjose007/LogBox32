@@ -1,0 +1,34 @@
+{
+ "rate": [
+  {
+   "maf_gps": 10.0,
+   "k": 1.0,
+   "lph": 3.2872
+  },
+  {
+   "maf_gps": 2.5,
+   "k": 1.0,
+   "lph": 0.8218
+  },
+  {
+   "maf_gps": 25.0,
+   "k": 1.1,
+   "lph": 9.0398
+  }
+ ],
+ "calibration": [
+  {
+   "k_old": 1.0,
+   "real_l": 40.0,
+   "estimated_l": 36.0,
+   "k_new": 1.0333
+  },
+  {
+   "k_old": 1.2,
+   "real_l": 30.0,
+   "estimated_l": 30.0,
+   "k_new": 1.14
+  }
+ ],
+ "tolerance": 0.0005
+}

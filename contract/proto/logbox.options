@@ -1,0 +1,24 @@
+# Tamaños máximos para nanopb (firmware). La app (Dart) no tiene límites.
+logbox.v1.LiveFrame.values        max_count:32
+logbox.v1.Event.rule_id           max_size:8
+logbox.v1.Event.snapshot          max_count:16
+logbox.v1.Event.detail            max_size:96
+logbox.v1.Command.payload         max_size:160
+logbox.v1.CommandResponse.payload max_size:200
+logbox.v1.CommandResponse.message max_size:48
+logbox.v1.DeviceInfo.device_id    max_size:12
+logbox.v1.DeviceInfo.fw_version   max_size:16
+logbox.v1.DeviceInfo.hw_rev       max_size:16
+logbox.v1.DeviceInfo.elm_version  max_size:24
+logbox.v1.DeviceInfo.supported_signals max_count:40
+logbox.v1.DtcCode.code            max_size:8
+logbox.v1.DtcReport.codes         max_count:16
+logbox.v1.FreezeFrame.dtc         max_size:8
+logbox.v1.FreezeFrame.values      max_count:20
+logbox.v1.Readiness.raw           max_size:4
+logbox.v1.DeviceConfig.elm_name   max_size:24
+logbox.v1.DeviceConfig.elm_mac    max_size:18
+logbox.v1.DeviceConfig.elm_pin    max_size:8
+logbox.v1.OtaBegin.sha256         max_size:32
+logbox.v1.OtaBegin.signature      max_size:80
+logbox.v1.OtaBegin.version        max_size:16

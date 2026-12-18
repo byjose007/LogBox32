@@ -1,0 +1,18 @@
+# Servicio BLE (especificación §7.2). Todas las tramas binarias: proto/logbox.proto.
+mtu: 247
+advertised_name_prefix: "LogBox-"
+service: c41a0001-9b6e-4b2e-9f4a-1f3c5a7d0e01
+characteristics:
+  device_info:      { uuid: c41a0002-9b6e-4b2e-9f4a-1f3c5a7d0e01, props: [read],              message: DeviceInfo }
+  live:             { uuid: c41a0003-9b6e-4b2e-9f4a-1f3c5a7d0e01, props: [notify],            message: LiveFrame }
+  events:           { uuid: c41a0004-9b6e-4b2e-9f4a-1f3c5a7d0e01, props: [indicate],          message: Event }
+  command:          { uuid: c41a0005-9b6e-4b2e-9f4a-1f3c5a7d0e01, props: [write],             message: Command, encrypted: true }
+  command_response: { uuid: c41a0006-9b6e-4b2e-9f4a-1f3c5a7d0e01, props: [notify],            message: CommandResponse }
+  log_data:         { uuid: c41a0007-9b6e-4b2e-9f4a-1f3c5a7d0e01, props: [notify],            message: LogChunk }
+  ota:              { uuid: c41a0008-9b6e-4b2e-9f4a-1f3c5a7d0e01, props: [write_no_response], message: raw_bytes, encrypted: true }
+security:
+  pairing: le_secure_connections
+  passkey: static_6_digits_generated_on_first_boot
+ota:
+  chunk_bytes: 240
+  signature: ecdsa_p256_sha256

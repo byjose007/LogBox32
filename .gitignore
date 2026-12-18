@@ -1,0 +1,19 @@
+.DS_Store
+.env
+*.local
+.venv/
+__pycache__/
+# firmware
+firmware/.pio/
+firmware/.vscode/
+# app
+app/.dart_tool/
+app/build/
+app/.flutter-plugins*
+app/ios/Pods/
+app/ios/.symlinks/
+app/android/.gradle/
+app/android/local.properties
+# keys
+*.pem
+!**/public_key.pem

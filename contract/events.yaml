@@ -1,0 +1,24 @@
+# Catálogo de eventos (especificación §7.5). Enum en proto/logbox.proto (EventType).
+events:
+  TRIP_START:      { origin: [firmware, app], data: "" }
+  TRIP_END:        { origin: [firmware, app], data: "distance_km, duration_s, max_speed, max_coolant, idle_s" }
+  ENGINE_START:    { origin: [firmware],      data: "crank_min_v, rest_v (snapshot battery_v), detail=crank_min_v;rest_v;off_s" }
+  HARSH_ACCEL:     { origin: [firmware],      data: "accel_kmhps, speed_kmh" }
+  HARSH_BRAKE:     { origin: [firmware],      data: "accel_kmhps, speed_kmh" }
+  OVERSPEED_START: { origin: [app],           data: "limit, speed" }
+  OVERSPEED_END:   { origin: [app],           data: "limit, max_speed, duration_s" }
+  COLD_HIGH_RPM:   { origin: [firmware],      data: "rpm, coolant_c" }
+  IDLE_LONG:       { origin: [firmware],      data: "minutes" }
+  DTC_NEW:         { origin: [firmware],      data: "detail = lista de códigos" }
+  DTC_CLEARED:     { origin: [firmware],      data: "detail = códigos borrados" }
+  MIL_ON:          { origin: [firmware],      data: "dtc_count" }
+  MIL_OFF:         { origin: [firmware],      data: "dtc_count" }
+  ALERT_RAISED:    { origin: [firmware, app], data: "rule_id, snapshot" }
+  ALERT_CLEARED:   { origin: [firmware, app], data: "rule_id" }
+  LOW_BATTERY:     { origin: [firmware],      data: "battery_v" }
+  POWER_LOSS:      { origin: [firmware],      data: "battery_v" }
+  IMPACT:          { origin: [imu],           data: "fase 3" }
+  GEOFENCE_ENTER:  { origin: [app],           data: "fase 3" }
+  GEOFENCE_EXIT:   { origin: [app],           data: "fase 3" }
+  DEVICE_BOOT:     { origin: [firmware],      data: "detail = fw_version;reset_reason" }
+  FW_UPDATED:      { origin: [firmware],      data: "detail = old;new" }

@@ -1,0 +1,284 @@
+# Catálogo de reglas (especificación §12.1). Fuente única de umbrales y mensajes.
+# Cada lenguaje implementa la lógica a mano y se verifica con contract/tests/rules/*.json.
+#
+# Semántica común (histéresis):
+#  - El motor de reglas guarda el último valor conocido de cada señal (muestreo y retención).
+#  - Una regla «sostenida» se abre cuando su condición se cumple sin interrupción durante hold_s,
+#    y se cierra cuando deja de cumplirse sin interrupción durante hold_s × close_factor.
+#  - Una regla de «evento» (kind: event) genera un evento instantáneo con separación mínima cooldown_s.
+#  - Motor en marcha: rpm > engine_on_rpm. Parado: speed_kmh == 0. Caliente: coolant_c > warm_c.
+#  - Lazo cerrado: fuel_sys_status == closed_loop_code.
+# where: dónde se implementa en la fase 1 (firmware, app). «server» llega en la fase 2.
+schemaVersion: 1
+
+defaults:
+  close_factor: 2
+  engine_on_rpm: 400
+  warm_c: 75
+  closed_loop_code: 2
+  cruise_min_kmh: 40
+  cruise_max_kmh: 80
+  dedupe_notify_s: 900
+
+rules:
+  R-001:
+    kind: sustained
+    severity: CRITICAL
+    system: cooling
+    where: [firmware, app]
+    params: { coolant_min_c: 105, hold_s: 10 }
+    title_es: "Recalentamiento del motor"
+    meaning_es: "El refrigerante está a {coolant_c} °C. El motor puede dañarse gravemente."
+    action_es: "Detente en un lugar seguro, apaga el motor y no abras el depósito del refrigerante en caliente."
+    can_drive: "no"
+
+  R-002:
+    kind: sustained
+    severity: HIGH
+    system: cooling
+    where: [firmware, app]
+    params: { coolant_min_c: 100, hold_s: 30 }
+    title_es: "Temperatura del motor alta"
+    meaning_es: "El refrigerante está a {coolant_c} °C, por encima de lo normal."
+    action_es: "Apaga el aire acondicionado, conduce suave y revisa el nivel de refrigerante y el ventilador cuando el motor se enfríe."
+    can_drive: "caution"
+
+  R-003:
+    kind: sustained
+    severity: CRITICAL
+    system: electrical
+    where: [firmware, app]
+    params: { battery_max_v: 13.0, engine_running_min_s: 60, hold_s: 30 }
+    title_es: "El alternador no carga"
+    meaning_es: "La batería no está recibiendo carga ({battery_v} V con el motor encendido)."
+    action_es: "Puedes llegar a destino, pero evita apagar el motor lejos de casa y revisa el alternador y su correa hoy mismo."
+    can_drive: "caution"
+
+  R-004:
+    kind: sustained
+    severity: HIGH
+    system: electrical
+    where: [firmware, app]
+    params: { battery_min_v: 15.0, hold_s: 10 }
+    title_es: "Sobretensión de carga"
+    meaning_es: "El sistema de carga entrega {battery_v} V, demasiado alto para la batería."
+    action_es: "Revisa el regulador del alternador pronto; la sobrecarga daña la batería y la electrónica."
+    can_drive: "caution"
+
+  R-005:
+    kind: rest_voltage
+    severity: MEDIUM
+    system: electrical
+    where: [app]
+    params: { rest_min_s: 1800, battery_max_v: 12.2, high_below_v: 11.8 }
+    title_es: "Batería baja en reposo"
+    meaning_es: "Tras estar parado, la batería marcaba {battery_v} V. Una batería sana en reposo está por encima de 12,4 V."
+    action_es: "Haz revisar la batería y los bornes; si tiene más de 3 años, considera cambiarla."
+    can_drive: "yes"
+
+  R-006:
+    kind: crank
+    severity: MEDIUM
+    system: electrical
+    where: [app]
+    params: { crank_min_v: 9.6, drop_v: 0.5, history: 30 }
+    title_es: "Arranque débil"
+    meaning_es: "Al arrancar, la tensión bajó a {crank_v} V."
+    action_es: "La batería o el motor de arranque se están desgastando; haz una prueba de carga de batería."
+    can_drive: "yes"
+
+  R-007:
+    kind: sustained
+    severity: HIGH
+    system: engine
+    where: [firmware, app]
+    params: { hold_s: 0 }
+    title_es: "Testigo de check engine encendido"
+    meaning_es: "La computadora del motor detectó una falla y encendió el testigo."
+    action_es: "Lee los códigos de avería en la pestaña Averías para saber qué la causó."
+    can_drive: "caution"
+
+  R-008:
+    kind: dtc_new
+    severity: FROM_KB
+    system: engine
+    where: [firmware, app]
+    params: {}
+    title_es: "Código de avería nuevo"
+    meaning_es: "Apareció el código {code}: {code_title}."
+    action_es: "Abre el código para ver qué significa y qué hacer."
+    can_drive: "caution"
+
+  R-009:
+    kind: sustained
+    severity: MEDIUM
+    system: engine
+    where: [app]
+    params: { ltft_min_pct: 10, total_min_pct: 15, hold_s: 300 }
+    title_es: "Mezcla pobre sostenida"
+    meaning_es: "La computadora está añadiendo combustible de más para compensar ({ltft_b1_pct} % a largo plazo). Suele indicar entrada de aire o poca presión de combustible."
+    action_es: "Revisa fugas de vacío, el filtro de aire y el sensor MAF; si sigue, mide la presión de combustible."
+    can_drive: "yes"
+
+  R-010:
+    kind: sustained
+    severity: MEDIUM
+    system: engine
+    where: [app]
+    params: { ltft_max_pct: -10, total_max_pct: -15, hold_s: 300 }
+    title_es: "Mezcla rica sostenida"
+    meaning_es: "La computadora está quitando combustible para compensar ({ltft_b1_pct} % a largo plazo)."
+    action_es: "Revisa inyectores que gotean, el regulador de presión y la sonda lambda."
+    can_drive: "yes"
+
+  R-011:
+    kind: server
+    severity: MEDIUM
+    system: engine
+    where: []
+    params: { idle_vs_cruise_points: 8 }
+    title_es: "Posible fuga de vacío"
+    meaning_es: "La corrección de mezcla en ralentí es mucho mayor que en crucero."
+    action_es: "Revisa mangueras de vacío y juntas del colector de admisión."
+    can_drive: "yes"
+
+  R-012:
+    kind: window_stats
+    severity: MEDIUM
+    system: emissions
+    where: [app]
+    params: { o2_std_max_v: 0.05, min_samples: 30 }
+    title_es: "Sonda lambda delantera lenta"
+    meaning_es: "La sonda delantera casi no oscila en crucero; puede estar envejecida."
+    action_es: "Haz revisar la sonda lambda delantera; una sonda lenta sube el consumo."
+    can_drive: "yes"
+
+  R-013:
+    kind: window_stats
+    severity: MEDIUM
+    system: emissions
+    where: [app]
+    params: { ratio_min: 0.7, min_samples: 30 }
+    title_es: "Catalizador posiblemente agotado"
+    meaning_es: "La sonda trasera copia a la delantera; el catalizador ya no limpia bien los gases."
+    action_es: "Haz revisar el catalizador antes de la revisión de emisiones."
+    can_drive: "yes"
+
+  R-014:
+    kind: warmup
+    severity: MEDIUM
+    system: cooling
+    where: [app]
+    params: { running_s: 900, warm_c: 75 }
+    title_es: "Termostato abierto"
+    meaning_es: "El motor lleva 15 minutos en marcha sin llegar a su temperatura de trabajo."
+    action_es: "Probablemente el termostato está pegado abierto; cambiarlo es barato y baja el consumo."
+    can_drive: "yes"
+
+  R-015:
+    kind: sustained
+    severity: LOW
+    system: engine
+    where: [app]
+    params: { coolant_min_c: 80, rpm_min: 1000, hold_s: 30 }
+    title_es: "Ralentí alto"
+    meaning_es: "Con el motor caliente y el carro parado, las revoluciones están en {rpm} rpm."
+    action_es: "Revisa la válvula de control de ralentí y el cuerpo de aceleración."
+    can_drive: "yes"
+
+  R-016:
+    kind: window_stats
+    severity: LOW
+    system: engine
+    where: [app]
+    params: { rpm_std_min: 80, window_s: 60 }
+    title_es: "Ralentí inestable"
+    meaning_es: "Las revoluciones en ralentí suben y bajan más de lo normal."
+    action_es: "Revisa bujías, cables y fugas de vacío."
+    can_drive: "yes"
+
+  R-017:
+    kind: event
+    severity: INFO
+    system: driving
+    where: [firmware, app]
+    params: { speed_limit_kmh: 100, cooldown_s: 60 }
+    title_es: "Exceso de velocidad"
+    meaning_es: "Superaste el límite configurado ({speed_kmh} km/h)."
+    action_es: "Reduce la velocidad."
+    can_drive: "yes"
+
+  R-018:
+    kind: event
+    severity: LOW
+    system: driving
+    where: [firmware, app]
+    params: { coolant_max_c: 60, rpm_min: 3500, cooldown_s: 30 }
+    title_es: "Acelerón en frío"
+    meaning_es: "Subiste a {rpm} rpm con el motor frío ({coolant_c} °C)."
+    action_es: "Espera a que el motor se caliente antes de exigirle; así dura más."
+    can_drive: "yes"
+
+  R-019:
+    kind: sustained
+    severity: LOW
+    system: driving
+    where: [firmware, app]
+    params: { hold_s: 600 }
+    title_es: "Ralentí prolongado"
+    meaning_es: "Llevas más de 10 minutos parado con el motor encendido."
+    action_es: "Apaga el motor si vas a seguir esperando; el ralentí gasta combustible."
+    can_drive: "yes"
+
+  R-020:
+    kind: maintenance
+    severity: MEDIUM
+    severity_due_soon: LOW
+    system: maintenance
+    where: [app]
+    params: {}
+    title_es: "Cambio de aceite"
+    meaning_es: "El cambio de aceite está vencido o por vencer."
+    action_es: "Agenda el cambio de aceite y filtro."
+    can_drive: "yes"
+
+  R-021:
+    kind: maintenance
+    severity: LOW
+    system: maintenance
+    where: [app]
+    params: {}
+    title_es: "Mantenimiento pendiente"
+    meaning_es: "Una tarea de mantenimiento está vencida o por vencer."
+    action_es: "Revisa la pestaña Mantenimiento."
+    can_drive: "yes"
+
+# Pesos de la puntuación de salud (§12.2).
+health:
+  systems:
+    engine:      { weight: 25, name_es: "Motor y combustión", rules: [R-007, R-008, R-009, R-010, R-011, R-015, R-016, R-022, R-024] }
+    cooling:     { weight: 20, name_es: "Refrigeración",      rules: [R-001, R-002, R-014, R-023] }
+    electrical:  { weight: 20, name_es: "Eléctrico",          rules: [R-003, R-004, R-005, R-006] }
+    emissions:   { weight: 15, name_es: "Emisiones",          rules: [R-012, R-013] }
+    maintenance: { weight: 20, name_es: "Mantenimiento",      rules: [R-020, R-021] }
+  penalty: { LOW: 0.10, MEDIUM: 0.30, HIGH: 0.60, CRITICAL: 1.00 }
+  critical_cap: 40
+
+# Puntuación de conducción (§12.3).
+driving_score:
+  weights: { harsh_accel: 4, harsh_brake: 5, cold_high_rpm: 3, overspeed_min: 1, idle_min_over_3: 0.5 }
+  min_distance_km: 5
+  harsh_accel_kmhps: 10
+  harsh_brake_kmhps: -12
+  event_gap_s: 3
+  idle_free_s: 180
+
+# Consumo (§12.4).
+fuel:
+  gasoline: { afr: 14.7, density_g_per_l: 745 }
+  calibration_alpha: 0.3
+
+# Viajes (F-TRIP-01).
+trip:
+  start_rpm: 400
+  end_stopped_s: 60

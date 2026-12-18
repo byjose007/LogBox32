@@ -1,0 +1,78 @@
+{
+ "cases": [
+  {
+   "name": "R-005 batería sana",
+   "rule": "R-005",
+   "input": {
+    "off_s": 7200,
+    "rest_v": 12.6
+   },
+   "expect": null
+  },
+  {
+   "name": "R-005 batería baja",
+   "rule": "R-005",
+   "input": {
+    "off_s": 7200,
+    "rest_v": 12.1
+   },
+   "expect": "MEDIUM"
+  },
+  {
+   "name": "R-005 batería muy baja",
+   "rule": "R-005",
+   "input": {
+    "off_s": 7200,
+    "rest_v": 11.7
+   },
+   "expect": "HIGH"
+  },
+  {
+   "name": "R-005 reposo corto no cuenta",
+   "rule": "R-005",
+   "input": {
+    "off_s": 600,
+    "rest_v": 11.7
+   },
+   "expect": null
+  },
+  {
+   "name": "R-006 arranque normal",
+   "rule": "R-006",
+   "input": {
+    "crank_v": 10.4,
+    "history": [
+     10.5,
+     10.4,
+     10.5
+    ]
+   },
+   "expect": null
+  },
+  {
+   "name": "R-006 arranque bajo 9,6 V",
+   "rule": "R-006",
+   "input": {
+    "crank_v": 9.4,
+    "history": [
+     10.0
+    ]
+   },
+   "expect": "MEDIUM"
+  },
+  {
+   "name": "R-006 caída de 0,5 V en la historia",
+   "rule": "R-006",
+   "input": {
+    "crank_v": 9.9,
+    "history": [
+     10.5,
+     10.5,
+     10.4,
+     10.3
+    ]
+   },
+   "expect": "MEDIUM"
+  }
+ ]
+}

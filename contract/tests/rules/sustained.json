@@ -1,0 +1,6919 @@
+{
+ "cases": [
+  {
+   "name": "R-001 abre a los 10 s y cierra a los 20 s",
+   "rule": "R-001",
+   "samples": [
+    {
+     "t": 0,
+     "v": {
+      "coolant_c": 104
+     }
+    },
+    {
+     "t": 1,
+     "v": {
+      "coolant_c": 104
+     }
+    },
+    {
+     "t": 2,
+     "v": {
+      "coolant_c": 104
+     }
+    },
+    {
+     "t": 3,
+     "v": {
+      "coolant_c": 104
+     }
+    },
+    {
+     "t": 4,
+     "v": {
+      "coolant_c": 104
+     }
+    },
+    {
+     "t": 5,
+     "v": {
+      "coolant_c": 106
+     }
+    },
+    {
+     "t": 6,
+     "v": {
+      "coolant_c": 106
+     }
+    },
+    {
+     "t": 7,
+     "v": {
+      "coolant_c": 106
+     }
+    },
+    {
+     "t": 8,
+     "v": {
+      "coolant_c": 106
+     }
+    },
+    {
+     "t": 9,
+     "v": {
+      "coolant_c": 106
+     }
+    },
+    {
+     "t": 10,
+     "v": {
+      "coolant_c": 106
+     }
+    },
+    {
+     "t": 11,
+     "v": {
+      "coolant_c": 106
+     }
+    },
+    {
+     "t": 12,
+     "v": {
+      "coolant_c": 106
+     }
+    },
+    {
+     "t": 13,
+     "v": {
+      "coolant_c": 106
+     }
+    },
+    {
+     "t": 14,
+     "v": {
+      "coolant_c": 106
+     }
+    },
+    {
+     "t": 15,
+     "v": {
+      "coolant_c": 106
+     }
+    },
+    {
+     "t": 16,
+     "v": {
+      "coolant_c": 106
+     }
+    },
+    {
+     "t": 17,
+     "v": {
+      "coolant_c": 106
+     }
+    },
+    {
+     "t": 18,
+     "v": {
+      "coolant_c": 106
+     }
+    },
+    {
+     "t": 19,
+     "v": {
+      "coolant_c": 106
+     }
+    },
+    {
+     "t": 20,
+     "v": {
+      "coolant_c": 106
+     }
+    },
+    {
+     "t": 21,
+     "v": {
+      "coolant_c": 100
+     }
+    },
+    {
+     "t": 22,
+     "v": {
+      "coolant_c": 100
+     }
+    },
+    {
+     "t": 23,
+     "v": {
+      "coolant_c": 100
+     }
+    },
+    {
+     "t": 24,
+     "v": {
+      "coolant_c": 100
+     }
+    },
+    {
+     "t": 25,
+     "v": {
+      "coolant_c": 100
+     }
+    },
+    {
+     "t": 26,
+     "v": {
+      "coolant_c": 100
+     }
+    },
+    {
+     "t": 27,
+     "v": {
+      "coolant_c": 100
+     }
+    },
+    {
+     "t": 28,
+     "v": {
+      "coolant_c": 100
+     }
+    },
+    {
+     "t": 29,
+     "v": {
+      "coolant_c": 100
+     }
+    },
+    {
+     "t": 30,
+     "v": {
+      "coolant_c": 100
+     }
+    },
+    {
+     "t": 31,
+     "v": {
+      "coolant_c": 100
+     }
+    },
+    {
+     "t": 32,
+     "v": {
+      "coolant_c": 100
+     }
+    },
+    {
+     "t": 33,
+     "v": {
+      "coolant_c": 100
+     }
+    },
+    {
+     "t": 34,
+     "v": {
+      "coolant_c": 100
+     }
+    },
+    {
+     "t": 35,
+     "v": {
+      "coolant_c": 100
+     }
+    },
+    {
+     "t": 36,
+     "v": {
+      "coolant_c": 100
+     }
+    },
+    {
+     "t": 37,
+     "v": {
+      "coolant_c": 100
+     }
+    },
+    {
+     "t": 38,
+     "v": {
+      "coolant_c": 100
+     }
+    },
+    {
+     "t": 39,
+     "v": {
+      "coolant_c": 100
+     }
+    },
+    {
+     "t": 40,
+     "v": {
+      "coolant_c": 100
+     }
+    },
+    {
+     "t": 41,
+     "v": {
+      "coolant_c": 100
+     }
+    },
+    {
+     "t": 42,
+     "v": {
+      "coolant_c": 100
+     }
+    },
+    {
+     "t": 43,
+     "v": {
+      "coolant_c": 100
+     }
+    },
+    {
+     "t": 44,
+     "v": {
+      "coolant_c": 100
+     }
+    },
+    {
+     "t": 45,
+     "v": {
+      "coolant_c": 100
+     }
+    },
+    {
+     "t": 46,
+     "v": {
+      "coolant_c": 100
+     }
+    },
+    {
+     "t": 47,
+     "v": {
+      "coolant_c": 100
+     }
+    },
+    {
+     "t": 48,
+     "v": {
+      "coolant_c": 100
+     }
+    },
+    {
+     "t": 49,
+     "v": {
+      "coolant_c": 100
+     }
+    },
+    {
+     "t": 50,
+     "v": {
+      "coolant_c": 100
+     }
+    }
+   ],
+   "expect": [
+    {
+     "t": 15,
+     "state": "open"
+    },
+    {
+     "t": 41,
+     "state": "closed"
+    }
+   ]
+  },
+  {
+   "name": "R-001 una interrupción reinicia la cuenta",
+   "rule": "R-001",
+   "samples": [
+    {
+     "t": 0,
+     "v": {
+      "coolant_c": 106
+     }
+    },
+    {
+     "t": 1,
+     "v": {
+      "coolant_c": 106
+     }
+    },
+    {
+     "t": 2,
+     "v": {
+      "coolant_c": 106
+     }
+    },
+    {
+     "t": 3,
+     "v": {
+      "coolant_c": 106
+     }
+    },
+    {
+     "t": 4,
+     "v": {
+      "coolant_c": 106
+     }
+    },
+    {
+     "t": 5,
+     "v": {
+      "coolant_c": 106
+     }
+    },
+    {
+     "t": 6,
+     "v": {
+      "coolant_c": 106
+     }
+    },
+    {
+     "t": 7,
+     "v": {
+      "coolant_c": 106
+     }
+    },
+    {
+     "t": 8,
+     "v": {
+      "coolant_c": 106
+     }
+    },
+    {
+     "t": 9,
+     "v": {
+      "coolant_c": 104
+     }
+    },
+    {
+     "t": 10,
+     "v": {
+      "coolant_c": 106
+     }
+    },
+    {
+     "t": 11,
+     "v": {
+      "coolant_c": 106
+     }
+    },
+    {
+     "t": 12,
+     "v": {
+      "coolant_c": 106
+     }
+    },
+    {
+     "t": 13,
+     "v": {
+      "coolant_c": 106
+     }
+    },
+    {
+     "t": 14,
+     "v": {
+      "coolant_c": 106
+     }
+    },
+    {
+     "t": 15,
+     "v": {
+      "coolant_c": 106
+     }
+    },
+    {
+     "t": 16,
+     "v": {
+      "coolant_c": 106
+     }
+    },
+    {
+     "t": 17,
+     "v": {
+      "coolant_c": 106
+     }
+    },
+    {
+     "t": 18,
+     "v": {
+      "coolant_c": 106
+     }
+    },
+    {
+     "t": 19,
+     "v": {
+      "coolant_c": 106
+     }
+    },
+    {
+     "t": 20,
+     "v": {
+      "coolant_c": 106
+     }
+    },
+    {
+     "t": 21,
+     "v": {
+      "coolant_c": 106
+     }
+    },
+    {
+     "t": 22,
+     "v": {
+      "coolant_c": 106
+     }
+    },
+    {
+     "t": 23,
+     "v": {
+      "coolant_c": 106
+     }
+    },
+    {
+     "t": 24,
+     "v": {
+      "coolant_c": 106
+     }
+    },
+    {
+     "t": 25,
+     "v": {
+      "coolant_c": 106
+     }
+    },
+    {
+     "t": 26,
+     "v": {
+      "coolant_c": 106
+     }
+    },
+    {
+     "t": 27,
+     "v": {
+      "coolant_c": 106
+     }
+    },
+    {
+     "t": 28,
+     "v": {
+      "coolant_c": 106
+     }
+    },
+    {
+     "t": 29,
+     "v": {
+      "coolant_c": 106
+     }
+    },
+    {
+     "t": 30,
+     "v": {
+      "coolant_c": 106
+     }
+    }
+   ],
+   "expect": [
+    {
+     "t": 20,
+     "state": "open"
+    }
+   ]
+  },
+  {
+   "name": "R-002 temperatura alta",
+   "rule": "R-002",
+   "samples": [
+    {
+     "t": 0,
+     "v": {
+      "coolant_c": 101
+     }
+    },
+    {
+     "t": 5,
+     "v": {
+      "coolant_c": 101
+     }
+    },
+    {
+     "t": 10,
+     "v": {
+      "coolant_c": 101
+     }
+    },
+    {
+     "t": 15,
+     "v": {
+      "coolant_c": 101
+     }
+    },
+    {
+     "t": 20,
+     "v": {
+      "coolant_c": 101
+     }
+    },
+    {
+     "t": 25,
+     "v": {
+      "coolant_c": 101
+     }
+    },
+    {
+     "t": 30,
+     "v": {
+      "coolant_c": 101
+     }
+    },
+    {
+     "t": 35,
+     "v": {
+      "coolant_c": 101
+     }
+    },
+    {
+     "t": 40,
+     "v": {
+      "coolant_c": 101
+     }
+    },
+    {
+     "t": 45,
+     "v": {
+      "coolant_c": 95
+     }
+    },
+    {
+     "t": 50,
+     "v": {
+      "coolant_c": 95
+     }
+    },
+    {
+     "t": 55,
+     "v": {
+      "coolant_c": 95
+     }
+    },
+    {
+     "t": 60,
+     "v": {
+      "coolant_c": 95
+     }
+    },
+    {
+     "t": 65,
+     "v": {
+      "coolant_c": 95
+     }
+    },
+    {
+     "t": 70,
+     "v": {
+      "coolant_c": 95
+     }
+    },
+    {
+     "t": 75,
+     "v": {
+      "coolant_c": 95
+     }
+    },
+    {
+     "t": 80,
+     "v": {
+      "coolant_c": 95
+     }
+    },
+    {
+     "t": 85,
+     "v": {
+      "coolant_c": 95
+     }
+    },
+    {
+     "t": 90,
+     "v": {
+      "coolant_c": 95
+     }
+    },
+    {
+     "t": 95,
+     "v": {
+      "coolant_c": 95
+     }
+    },
+    {
+     "t": 100,
+     "v": {
+      "coolant_c": 95
+     }
+    },
+    {
+     "t": 105,
+     "v": {
+      "coolant_c": 95
+     }
+    },
+    {
+     "t": 110,
+     "v": {
+      "coolant_c": 95
+     }
+    },
+    {
+     "t": 115,
+     "v": {
+      "coolant_c": 95
+     }
+    },
+    {
+     "t": 120,
+     "v": {
+      "coolant_c": 95
+     }
+    }
+   ],
+   "expect": [
+    {
+     "t": 30,
+     "state": "open"
+    },
+    {
+     "t": 105,
+     "state": "closed"
+    }
+   ]
+  },
+  {
+   "name": "R-003 alternador sin carga",
+   "rule": "R-003",
+   "samples": [
+    {
+     "t": 0,
+     "v": {
+      "rpm": 800,
+      "battery_v": 14.0
+     }
+    },
+    {
+     "t": 5,
+     "v": {
+      "rpm": 800,
+      "battery_v": 14.0
+     }
+    },
+    {
+     "t": 10,
+     "v": {
+      "rpm": 800,
+      "battery_v": 14.0
+     }
+    },
+    {
+     "t": 15,
+     "v": {
+      "rpm": 800,
+      "battery_v": 14.0
+     }
+    },
+    {
+     "t": 20,
+     "v": {
+      "rpm": 800,
+      "battery_v": 14.0
+     }
+    },
+    {
+     "t": 25,
+     "v": {
+      "rpm": 800,
+      "battery_v": 14.0
+     }
+    },
+    {
+     "t": 30,
+     "v": {
+      "rpm": 800,
+      "battery_v": 14.0
+     }
+    },
+    {
+     "t": 35,
+     "v": {
+      "rpm": 800,
+      "battery_v": 14.0
+     }
+    },
+    {
+     "t": 40,
+     "v": {
+      "rpm": 800,
+      "battery_v": 14.0
+     }
+    },
+    {
+     "t": 45,
+     "v": {
+      "rpm": 800,
+      "battery_v": 14.0
+     }
+    },
+    {
+     "t": 50,
+     "v": {
+      "rpm": 800,
+      "battery_v": 12.5
+     }
+    },
+    {
+     "t": 55,
+     "v": {
+      "rpm": 800,
+      "battery_v": 12.5
+     }
+    },
+    {
+     "t": 60,
+     "v": {
+      "rpm": 800,
+      "battery_v": 12.5
+     }
+    },
+    {
+     "t": 65,
+     "v": {
+      "rpm": 800,
+      "battery_v": 12.5
+     }
+    },
+    {
+     "t": 70,
+     "v": {
+      "rpm": 800,
+      "battery_v": 12.5
+     }
+    },
+    {
+     "t": 75,
+     "v": {
+      "rpm": 800,
+      "battery_v": 12.5
+     }
+    },
+    {
+     "t": 80,
+     "v": {
+      "rpm": 800,
+      "battery_v": 12.5
+     }
+    },
+    {
+     "t": 85,
+     "v": {
+      "rpm": 800,
+      "battery_v": 12.5
+     }
+    },
+    {
+     "t": 90,
+     "v": {
+      "rpm": 800,
+      "battery_v": 12.5
+     }
+    },
+    {
+     "t": 95,
+     "v": {
+      "rpm": 800,
+      "battery_v": 12.5
+     }
+    },
+    {
+     "t": 100,
+     "v": {
+      "rpm": 800,
+      "battery_v": 12.5
+     }
+    },
+    {
+     "t": 105,
+     "v": {
+      "rpm": 800,
+      "battery_v": 12.5
+     }
+    },
+    {
+     "t": 110,
+     "v": {
+      "rpm": 800,
+      "battery_v": 12.5
+     }
+    },
+    {
+     "t": 115,
+     "v": {
+      "rpm": 800,
+      "battery_v": 12.5
+     }
+    },
+    {
+     "t": 120,
+     "v": {
+      "rpm": 800,
+      "battery_v": 12.5
+     }
+    },
+    {
+     "t": 125,
+     "v": {
+      "rpm": 800,
+      "battery_v": 12.5
+     }
+    },
+    {
+     "t": 130,
+     "v": {
+      "rpm": 800,
+      "battery_v": 12.5
+     }
+    },
+    {
+     "t": 135,
+     "v": {
+      "rpm": 800,
+      "battery_v": 12.5
+     }
+    },
+    {
+     "t": 140,
+     "v": {
+      "rpm": 800,
+      "battery_v": 12.5
+     }
+    },
+    {
+     "t": 145,
+     "v": {
+      "rpm": 800,
+      "battery_v": 12.5
+     }
+    },
+    {
+     "t": 150,
+     "v": {
+      "rpm": 800,
+      "battery_v": 14.1
+     }
+    },
+    {
+     "t": 155,
+     "v": {
+      "rpm": 800,
+      "battery_v": 14.1
+     }
+    },
+    {
+     "t": 160,
+     "v": {
+      "rpm": 800,
+      "battery_v": 14.1
+     }
+    },
+    {
+     "t": 165,
+     "v": {
+      "rpm": 800,
+      "battery_v": 14.1
+     }
+    },
+    {
+     "t": 170,
+     "v": {
+      "rpm": 800,
+      "battery_v": 14.1
+     }
+    },
+    {
+     "t": 175,
+     "v": {
+      "rpm": 800,
+      "battery_v": 14.1
+     }
+    },
+    {
+     "t": 180,
+     "v": {
+      "rpm": 800,
+      "battery_v": 14.1
+     }
+    },
+    {
+     "t": 185,
+     "v": {
+      "rpm": 800,
+      "battery_v": 14.1
+     }
+    },
+    {
+     "t": 190,
+     "v": {
+      "rpm": 800,
+      "battery_v": 14.1
+     }
+    },
+    {
+     "t": 195,
+     "v": {
+      "rpm": 800,
+      "battery_v": 14.1
+     }
+    },
+    {
+     "t": 200,
+     "v": {
+      "rpm": 800,
+      "battery_v": 14.1
+     }
+    },
+    {
+     "t": 205,
+     "v": {
+      "rpm": 800,
+      "battery_v": 14.1
+     }
+    },
+    {
+     "t": 210,
+     "v": {
+      "rpm": 800,
+      "battery_v": 14.1
+     }
+    },
+    {
+     "t": 215,
+     "v": {
+      "rpm": 800,
+      "battery_v": 14.1
+     }
+    },
+    {
+     "t": 220,
+     "v": {
+      "rpm": 800,
+      "battery_v": 14.1
+     }
+    },
+    {
+     "t": 225,
+     "v": {
+      "rpm": 800,
+      "battery_v": 14.1
+     }
+    },
+    {
+     "t": 230,
+     "v": {
+      "rpm": 800,
+      "battery_v": 14.1
+     }
+    },
+    {
+     "t": 235,
+     "v": {
+      "rpm": 800,
+      "battery_v": 14.1
+     }
+    },
+    {
+     "t": 240,
+     "v": {
+      "rpm": 800,
+      "battery_v": 14.1
+     }
+    },
+    {
+     "t": 245,
+     "v": {
+      "rpm": 800,
+      "battery_v": 14.1
+     }
+    },
+    {
+     "t": 250,
+     "v": {
+      "rpm": 800,
+      "battery_v": 14.1
+     }
+    }
+   ],
+   "expect": [
+    {
+     "t": 95,
+     "state": "open"
+    },
+    {
+     "t": 210,
+     "state": "closed"
+    }
+   ]
+  },
+  {
+   "name": "R-003 no salta con el motor apagado",
+   "rule": "R-003",
+   "samples": [
+    {
+     "t": 0,
+     "v": {
+      "rpm": 0,
+      "battery_v": 12.4
+     }
+    },
+    {
+     "t": 5,
+     "v": {
+      "rpm": 0,
+      "battery_v": 12.4
+     }
+    },
+    {
+     "t": 10,
+     "v": {
+      "rpm": 0,
+      "battery_v": 12.4
+     }
+    },
+    {
+     "t": 15,
+     "v": {
+      "rpm": 0,
+      "battery_v": 12.4
+     }
+    },
+    {
+     "t": 20,
+     "v": {
+      "rpm": 0,
+      "battery_v": 12.4
+     }
+    },
+    {
+     "t": 25,
+     "v": {
+      "rpm": 0,
+      "battery_v": 12.4
+     }
+    },
+    {
+     "t": 30,
+     "v": {
+      "rpm": 0,
+      "battery_v": 12.4
+     }
+    },
+    {
+     "t": 35,
+     "v": {
+      "rpm": 0,
+      "battery_v": 12.4
+     }
+    },
+    {
+     "t": 40,
+     "v": {
+      "rpm": 0,
+      "battery_v": 12.4
+     }
+    },
+    {
+     "t": 45,
+     "v": {
+      "rpm": 0,
+      "battery_v": 12.4
+     }
+    },
+    {
+     "t": 50,
+     "v": {
+      "rpm": 0,
+      "battery_v": 12.4
+     }
+    },
+    {
+     "t": 55,
+     "v": {
+      "rpm": 0,
+      "battery_v": 12.4
+     }
+    },
+    {
+     "t": 60,
+     "v": {
+      "rpm": 0,
+      "battery_v": 12.4
+     }
+    },
+    {
+     "t": 65,
+     "v": {
+      "rpm": 0,
+      "battery_v": 12.4
+     }
+    },
+    {
+     "t": 70,
+     "v": {
+      "rpm": 0,
+      "battery_v": 12.4
+     }
+    },
+    {
+     "t": 75,
+     "v": {
+      "rpm": 0,
+      "battery_v": 12.4
+     }
+    },
+    {
+     "t": 80,
+     "v": {
+      "rpm": 0,
+      "battery_v": 12.4
+     }
+    },
+    {
+     "t": 85,
+     "v": {
+      "rpm": 0,
+      "battery_v": 12.4
+     }
+    },
+    {
+     "t": 90,
+     "v": {
+      "rpm": 0,
+      "battery_v": 12.4
+     }
+    },
+    {
+     "t": 95,
+     "v": {
+      "rpm": 0,
+      "battery_v": 12.4
+     }
+    },
+    {
+     "t": 100,
+     "v": {
+      "rpm": 0,
+      "battery_v": 12.4
+     }
+    }
+   ],
+   "expect": []
+  },
+  {
+   "name": "R-004 sobretensión",
+   "rule": "R-004",
+   "samples": [
+    {
+     "t": 0,
+     "v": {
+      "battery_v": 14.4
+     }
+    },
+    {
+     "t": 2,
+     "v": {
+      "battery_v": 14.4
+     }
+    },
+    {
+     "t": 4,
+     "v": {
+      "battery_v": 14.4
+     }
+    },
+    {
+     "t": 6,
+     "v": {
+      "battery_v": 14.4
+     }
+    },
+    {
+     "t": 8,
+     "v": {
+      "battery_v": 14.4
+     }
+    },
+    {
+     "t": 10,
+     "v": {
+      "battery_v": 15.3
+     }
+    },
+    {
+     "t": 12,
+     "v": {
+      "battery_v": 15.3
+     }
+    },
+    {
+     "t": 14,
+     "v": {
+      "battery_v": 15.3
+     }
+    },
+    {
+     "t": 16,
+     "v": {
+      "battery_v": 15.3
+     }
+    },
+    {
+     "t": 18,
+     "v": {
+      "battery_v": 15.3
+     }
+    },
+    {
+     "t": 20,
+     "v": {
+      "battery_v": 15.3
+     }
+    },
+    {
+     "t": 22,
+     "v": {
+      "battery_v": 15.3
+     }
+    },
+    {
+     "t": 24,
+     "v": {
+      "battery_v": 15.3
+     }
+    },
+    {
+     "t": 26,
+     "v": {
+      "battery_v": 15.3
+     }
+    },
+    {
+     "t": 28,
+     "v": {
+      "battery_v": 15.3
+     }
+    },
+    {
+     "t": 30,
+     "v": {
+      "battery_v": 15.3
+     }
+    },
+    {
+     "t": 32,
+     "v": {
+      "battery_v": 14.2
+     }
+    },
+    {
+     "t": 34,
+     "v": {
+      "battery_v": 14.2
+     }
+    },
+    {
+     "t": 36,
+     "v": {
+      "battery_v": 14.2
+     }
+    },
+    {
+     "t": 38,
+     "v": {
+      "battery_v": 14.2
+     }
+    },
+    {
+     "t": 40,
+     "v": {
+      "battery_v": 14.2
+     }
+    },
+    {
+     "t": 42,
+     "v": {
+      "battery_v": 14.2
+     }
+    },
+    {
+     "t": 44,
+     "v": {
+      "battery_v": 14.2
+     }
+    },
+    {
+     "t": 46,
+     "v": {
+      "battery_v": 14.2
+     }
+    },
+    {
+     "t": 48,
+     "v": {
+      "battery_v": 14.2
+     }
+    },
+    {
+     "t": 50,
+     "v": {
+      "battery_v": 14.2
+     }
+    },
+    {
+     "t": 52,
+     "v": {
+      "battery_v": 14.2
+     }
+    },
+    {
+     "t": 54,
+     "v": {
+      "battery_v": 14.2
+     }
+    },
+    {
+     "t": 56,
+     "v": {
+      "battery_v": 14.2
+     }
+    },
+    {
+     "t": 58,
+     "v": {
+      "battery_v": 14.2
+     }
+    },
+    {
+     "t": 60,
+     "v": {
+      "battery_v": 14.2
+     }
+    }
+   ],
+   "expect": [
+    {
+     "t": 20,
+     "state": "open"
+    },
+    {
+     "t": 52,
+     "state": "closed"
+    }
+   ]
+  },
+  {
+   "name": "R-007 testigo",
+   "rule": "R-007",
+   "samples": [
+    {
+     "t": 0,
+     "v": {
+      "mil_on": 0
+     }
+    },
+    {
+     "t": 5,
+     "v": {
+      "mil_on": 1
+     }
+    },
+    {
+     "t": 10,
+     "v": {
+      "mil_on": 1
+     }
+    },
+    {
+     "t": 15,
+     "v": {
+      "mil_on": 0
+     }
+    },
+    {
+     "t": 20,
+     "v": {
+      "mil_on": 0
+     }
+    }
+   ],
+   "expect": [
+    {
+     "t": 5,
+     "state": "open"
+    },
+    {
+     "t": 15,
+     "state": "closed"
+    }
+   ]
+  },
+  {
+   "name": "R-009 ltft > 10 %",
+   "rule": "R-009",
+   "samples": [
+    {
+     "t": 0,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 10,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 20,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 30,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 40,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 50,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 60,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 70,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 80,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 90,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 100,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 110,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 120,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 130,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 140,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 150,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 160,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 170,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 180,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 190,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 200,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 210,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 220,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 230,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 240,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 250,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 260,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 270,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 280,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 290,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 300,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 310,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 320,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 330,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 340,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 350,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 360,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 370,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 380,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 390,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 400,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    }
+   ],
+   "expect": [
+    {
+     "t": 300,
+     "state": "open"
+    }
+   ]
+  },
+  {
+   "name": "R-009 suma > 15 %",
+   "rule": "R-009",
+   "samples": [
+    {
+     "t": 0,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 6.0,
+      "stft_b1_pct": 10.0
+     }
+    },
+    {
+     "t": 10,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 6.0,
+      "stft_b1_pct": 10.0
+     }
+    },
+    {
+     "t": 20,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 6.0,
+      "stft_b1_pct": 10.0
+     }
+    },
+    {
+     "t": 30,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 6.0,
+      "stft_b1_pct": 10.0
+     }
+    },
+    {
+     "t": 40,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 6.0,
+      "stft_b1_pct": 10.0
+     }
+    },
+    {
+     "t": 50,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 6.0,
+      "stft_b1_pct": 10.0
+     }
+    },
+    {
+     "t": 60,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 6.0,
+      "stft_b1_pct": 10.0
+     }
+    },
+    {
+     "t": 70,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 6.0,
+      "stft_b1_pct": 10.0
+     }
+    },
+    {
+     "t": 80,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 6.0,
+      "stft_b1_pct": 10.0
+     }
+    },
+    {
+     "t": 90,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 6.0,
+      "stft_b1_pct": 10.0
+     }
+    },
+    {
+     "t": 100,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 6.0,
+      "stft_b1_pct": 10.0
+     }
+    },
+    {
+     "t": 110,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 6.0,
+      "stft_b1_pct": 10.0
+     }
+    },
+    {
+     "t": 120,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 6.0,
+      "stft_b1_pct": 10.0
+     }
+    },
+    {
+     "t": 130,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 6.0,
+      "stft_b1_pct": 10.0
+     }
+    },
+    {
+     "t": 140,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 6.0,
+      "stft_b1_pct": 10.0
+     }
+    },
+    {
+     "t": 150,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 6.0,
+      "stft_b1_pct": 10.0
+     }
+    },
+    {
+     "t": 160,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 6.0,
+      "stft_b1_pct": 10.0
+     }
+    },
+    {
+     "t": 170,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 6.0,
+      "stft_b1_pct": 10.0
+     }
+    },
+    {
+     "t": 180,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 6.0,
+      "stft_b1_pct": 10.0
+     }
+    },
+    {
+     "t": 190,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 6.0,
+      "stft_b1_pct": 10.0
+     }
+    },
+    {
+     "t": 200,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 6.0,
+      "stft_b1_pct": 10.0
+     }
+    },
+    {
+     "t": 210,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 6.0,
+      "stft_b1_pct": 10.0
+     }
+    },
+    {
+     "t": 220,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 6.0,
+      "stft_b1_pct": 10.0
+     }
+    },
+    {
+     "t": 230,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 6.0,
+      "stft_b1_pct": 10.0
+     }
+    },
+    {
+     "t": 240,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 6.0,
+      "stft_b1_pct": 10.0
+     }
+    },
+    {
+     "t": 250,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 6.0,
+      "stft_b1_pct": 10.0
+     }
+    },
+    {
+     "t": 260,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 6.0,
+      "stft_b1_pct": 10.0
+     }
+    },
+    {
+     "t": 270,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 6.0,
+      "stft_b1_pct": 10.0
+     }
+    },
+    {
+     "t": 280,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 6.0,
+      "stft_b1_pct": 10.0
+     }
+    },
+    {
+     "t": 290,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 6.0,
+      "stft_b1_pct": 10.0
+     }
+    },
+    {
+     "t": 300,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 6.0,
+      "stft_b1_pct": 10.0
+     }
+    },
+    {
+     "t": 310,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 6.0,
+      "stft_b1_pct": 10.0
+     }
+    },
+    {
+     "t": 320,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 6.0,
+      "stft_b1_pct": 10.0
+     }
+    },
+    {
+     "t": 330,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 6.0,
+      "stft_b1_pct": 10.0
+     }
+    },
+    {
+     "t": 340,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 6.0,
+      "stft_b1_pct": 10.0
+     }
+    },
+    {
+     "t": 350,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 6.0,
+      "stft_b1_pct": 10.0
+     }
+    },
+    {
+     "t": 360,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 6.0,
+      "stft_b1_pct": 10.0
+     }
+    },
+    {
+     "t": 370,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 6.0,
+      "stft_b1_pct": 10.0
+     }
+    },
+    {
+     "t": 380,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 6.0,
+      "stft_b1_pct": 10.0
+     }
+    },
+    {
+     "t": 390,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 6.0,
+      "stft_b1_pct": 10.0
+     }
+    },
+    {
+     "t": 400,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 6.0,
+      "stft_b1_pct": 10.0
+     }
+    }
+   ],
+   "expect": [
+    {
+     "t": 300,
+     "state": "open"
+    }
+   ]
+  },
+  {
+   "name": "R-009 no salta en lazo abierto",
+   "rule": "R-009",
+   "samples": [
+    {
+     "t": 0,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 4,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 10,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 4,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 20,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 4,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 30,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 4,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 40,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 4,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 50,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 4,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 60,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 4,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 70,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 4,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 80,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 4,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 90,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 4,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 100,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 4,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 110,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 4,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 120,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 4,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 130,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 4,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 140,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 4,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 150,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 4,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 160,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 4,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 170,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 4,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 180,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 4,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 190,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 4,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 200,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 4,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 210,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 4,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 220,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 4,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 230,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 4,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 240,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 4,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 250,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 4,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 260,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 4,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 270,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 4,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 280,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 4,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 290,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 4,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 300,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 4,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 310,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 4,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 320,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 4,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 330,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 4,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 340,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 4,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 350,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 4,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 360,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 4,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 370,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 4,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 380,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 4,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 390,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 4,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 400,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 4,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    }
+   ],
+   "expect": []
+  },
+  {
+   "name": "R-009 no salta con el motor frío",
+   "rule": "R-009",
+   "samples": [
+    {
+     "t": 0,
+     "v": {
+      "coolant_c": 60,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 10,
+     "v": {
+      "coolant_c": 60,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 20,
+     "v": {
+      "coolant_c": 60,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 30,
+     "v": {
+      "coolant_c": 60,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 40,
+     "v": {
+      "coolant_c": 60,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 50,
+     "v": {
+      "coolant_c": 60,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 60,
+     "v": {
+      "coolant_c": 60,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 70,
+     "v": {
+      "coolant_c": 60,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 80,
+     "v": {
+      "coolant_c": 60,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 90,
+     "v": {
+      "coolant_c": 60,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 100,
+     "v": {
+      "coolant_c": 60,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 110,
+     "v": {
+      "coolant_c": 60,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 120,
+     "v": {
+      "coolant_c": 60,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 130,
+     "v": {
+      "coolant_c": 60,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 140,
+     "v": {
+      "coolant_c": 60,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 150,
+     "v": {
+      "coolant_c": 60,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 160,
+     "v": {
+      "coolant_c": 60,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 170,
+     "v": {
+      "coolant_c": 60,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 180,
+     "v": {
+      "coolant_c": 60,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 190,
+     "v": {
+      "coolant_c": 60,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 200,
+     "v": {
+      "coolant_c": 60,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 210,
+     "v": {
+      "coolant_c": 60,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 220,
+     "v": {
+      "coolant_c": 60,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 230,
+     "v": {
+      "coolant_c": 60,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 240,
+     "v": {
+      "coolant_c": 60,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 250,
+     "v": {
+      "coolant_c": 60,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 260,
+     "v": {
+      "coolant_c": 60,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 270,
+     "v": {
+      "coolant_c": 60,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 280,
+     "v": {
+      "coolant_c": 60,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 290,
+     "v": {
+      "coolant_c": 60,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 300,
+     "v": {
+      "coolant_c": 60,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 310,
+     "v": {
+      "coolant_c": 60,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 320,
+     "v": {
+      "coolant_c": 60,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 330,
+     "v": {
+      "coolant_c": 60,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 340,
+     "v": {
+      "coolant_c": 60,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 350,
+     "v": {
+      "coolant_c": 60,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 360,
+     "v": {
+      "coolant_c": 60,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 370,
+     "v": {
+      "coolant_c": 60,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 380,
+     "v": {
+      "coolant_c": 60,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 390,
+     "v": {
+      "coolant_c": 60,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    },
+    {
+     "t": 400,
+     "v": {
+      "coolant_c": 60,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": 12.0,
+      "stft_b1_pct": 1.0
+     }
+    }
+   ],
+   "expect": []
+  },
+  {
+   "name": "R-010 mezcla rica",
+   "rule": "R-010",
+   "samples": [
+    {
+     "t": 0,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": -11.0,
+      "stft_b1_pct": 0.0
+     }
+    },
+    {
+     "t": 10,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": -11.0,
+      "stft_b1_pct": 0.0
+     }
+    },
+    {
+     "t": 20,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": -11.0,
+      "stft_b1_pct": 0.0
+     }
+    },
+    {
+     "t": 30,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": -11.0,
+      "stft_b1_pct": 0.0
+     }
+    },
+    {
+     "t": 40,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": -11.0,
+      "stft_b1_pct": 0.0
+     }
+    },
+    {
+     "t": 50,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": -11.0,
+      "stft_b1_pct": 0.0
+     }
+    },
+    {
+     "t": 60,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": -11.0,
+      "stft_b1_pct": 0.0
+     }
+    },
+    {
+     "t": 70,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": -11.0,
+      "stft_b1_pct": 0.0
+     }
+    },
+    {
+     "t": 80,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": -11.0,
+      "stft_b1_pct": 0.0
+     }
+    },
+    {
+     "t": 90,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": -11.0,
+      "stft_b1_pct": 0.0
+     }
+    },
+    {
+     "t": 100,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": -11.0,
+      "stft_b1_pct": 0.0
+     }
+    },
+    {
+     "t": 110,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": -11.0,
+      "stft_b1_pct": 0.0
+     }
+    },
+    {
+     "t": 120,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": -11.0,
+      "stft_b1_pct": 0.0
+     }
+    },
+    {
+     "t": 130,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": -11.0,
+      "stft_b1_pct": 0.0
+     }
+    },
+    {
+     "t": 140,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": -11.0,
+      "stft_b1_pct": 0.0
+     }
+    },
+    {
+     "t": 150,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": -11.0,
+      "stft_b1_pct": 0.0
+     }
+    },
+    {
+     "t": 160,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": -11.0,
+      "stft_b1_pct": 0.0
+     }
+    },
+    {
+     "t": 170,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": -11.0,
+      "stft_b1_pct": 0.0
+     }
+    },
+    {
+     "t": 180,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": -11.0,
+      "stft_b1_pct": 0.0
+     }
+    },
+    {
+     "t": 190,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": -11.0,
+      "stft_b1_pct": 0.0
+     }
+    },
+    {
+     "t": 200,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": -11.0,
+      "stft_b1_pct": 0.0
+     }
+    },
+    {
+     "t": 210,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": -11.0,
+      "stft_b1_pct": 0.0
+     }
+    },
+    {
+     "t": 220,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": -11.0,
+      "stft_b1_pct": 0.0
+     }
+    },
+    {
+     "t": 230,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": -11.0,
+      "stft_b1_pct": 0.0
+     }
+    },
+    {
+     "t": 240,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": -11.0,
+      "stft_b1_pct": 0.0
+     }
+    },
+    {
+     "t": 250,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": -11.0,
+      "stft_b1_pct": 0.0
+     }
+    },
+    {
+     "t": 260,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": -11.0,
+      "stft_b1_pct": 0.0
+     }
+    },
+    {
+     "t": 270,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": -11.0,
+      "stft_b1_pct": 0.0
+     }
+    },
+    {
+     "t": 280,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": -11.0,
+      "stft_b1_pct": 0.0
+     }
+    },
+    {
+     "t": 290,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": -11.0,
+      "stft_b1_pct": 0.0
+     }
+    },
+    {
+     "t": 300,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": -11.0,
+      "stft_b1_pct": 0.0
+     }
+    },
+    {
+     "t": 310,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": -11.0,
+      "stft_b1_pct": 0.0
+     }
+    },
+    {
+     "t": 320,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": -11.0,
+      "stft_b1_pct": 0.0
+     }
+    },
+    {
+     "t": 330,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": -11.0,
+      "stft_b1_pct": 0.0
+     }
+    },
+    {
+     "t": 340,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": -11.0,
+      "stft_b1_pct": 0.0
+     }
+    },
+    {
+     "t": 350,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": -11.0,
+      "stft_b1_pct": 0.0
+     }
+    },
+    {
+     "t": 360,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": -11.0,
+      "stft_b1_pct": 0.0
+     }
+    },
+    {
+     "t": 370,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": -11.0,
+      "stft_b1_pct": 0.0
+     }
+    },
+    {
+     "t": 380,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": -11.0,
+      "stft_b1_pct": 0.0
+     }
+    },
+    {
+     "t": 390,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": -11.0,
+      "stft_b1_pct": 0.0
+     }
+    },
+    {
+     "t": 400,
+     "v": {
+      "coolant_c": 85,
+      "fuel_sys_status": 2,
+      "rpm": 2000,
+      "ltft_b1_pct": -11.0,
+      "stft_b1_pct": 0.0
+     }
+    }
+   ],
+   "expect": [
+    {
+     "t": 300,
+     "state": "open"
+    }
+   ]
+  },
+  {
+   "name": "R-012 sonda lenta",
+   "rule": "R-012",
+   "samples": [
+    {
+     "t": 0,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.45
+     }
+    },
+    {
+     "t": 1,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.46
+     }
+    },
+    {
+     "t": 2,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.45
+     }
+    },
+    {
+     "t": 3,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.46
+     }
+    },
+    {
+     "t": 4,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.45
+     }
+    },
+    {
+     "t": 5,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.46
+     }
+    },
+    {
+     "t": 6,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.45
+     }
+    },
+    {
+     "t": 7,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.46
+     }
+    },
+    {
+     "t": 8,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.45
+     }
+    },
+    {
+     "t": 9,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.46
+     }
+    },
+    {
+     "t": 10,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.45
+     }
+    },
+    {
+     "t": 11,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.46
+     }
+    },
+    {
+     "t": 12,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.45
+     }
+    },
+    {
+     "t": 13,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.46
+     }
+    },
+    {
+     "t": 14,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.45
+     }
+    },
+    {
+     "t": 15,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.46
+     }
+    },
+    {
+     "t": 16,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.45
+     }
+    },
+    {
+     "t": 17,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.46
+     }
+    },
+    {
+     "t": 18,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.45
+     }
+    },
+    {
+     "t": 19,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.46
+     }
+    },
+    {
+     "t": 20,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.45
+     }
+    },
+    {
+     "t": 21,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.46
+     }
+    },
+    {
+     "t": 22,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.45
+     }
+    },
+    {
+     "t": 23,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.46
+     }
+    },
+    {
+     "t": 24,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.45
+     }
+    },
+    {
+     "t": 25,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.46
+     }
+    },
+    {
+     "t": 26,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.45
+     }
+    },
+    {
+     "t": 27,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.46
+     }
+    },
+    {
+     "t": 28,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.45
+     }
+    },
+    {
+     "t": 29,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.46
+     }
+    },
+    {
+     "t": 30,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.45
+     }
+    },
+    {
+     "t": 31,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.46
+     }
+    },
+    {
+     "t": 32,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.45
+     }
+    },
+    {
+     "t": 33,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.46
+     }
+    },
+    {
+     "t": 34,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.45
+     }
+    },
+    {
+     "t": 35,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.46
+     }
+    },
+    {
+     "t": 36,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.45
+     }
+    },
+    {
+     "t": 37,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.46
+     }
+    },
+    {
+     "t": 38,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.45
+     }
+    },
+    {
+     "t": 39,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.46
+     }
+    }
+   ],
+   "expect": [
+    {
+     "t": 29,
+     "state": "open"
+    }
+   ]
+  },
+  {
+   "name": "R-012 sonda sana",
+   "rule": "R-012",
+   "samples": [
+    {
+     "t": 0,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.8
+     }
+    },
+    {
+     "t": 1,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.1
+     }
+    },
+    {
+     "t": 2,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.8
+     }
+    },
+    {
+     "t": 3,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.1
+     }
+    },
+    {
+     "t": 4,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.8
+     }
+    },
+    {
+     "t": 5,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.1
+     }
+    },
+    {
+     "t": 6,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.8
+     }
+    },
+    {
+     "t": 7,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.1
+     }
+    },
+    {
+     "t": 8,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.8
+     }
+    },
+    {
+     "t": 9,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.1
+     }
+    },
+    {
+     "t": 10,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.8
+     }
+    },
+    {
+     "t": 11,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.1
+     }
+    },
+    {
+     "t": 12,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.8
+     }
+    },
+    {
+     "t": 13,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.1
+     }
+    },
+    {
+     "t": 14,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.8
+     }
+    },
+    {
+     "t": 15,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.1
+     }
+    },
+    {
+     "t": 16,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.8
+     }
+    },
+    {
+     "t": 17,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.1
+     }
+    },
+    {
+     "t": 18,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.8
+     }
+    },
+    {
+     "t": 19,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.1
+     }
+    },
+    {
+     "t": 20,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.8
+     }
+    },
+    {
+     "t": 21,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.1
+     }
+    },
+    {
+     "t": 22,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.8
+     }
+    },
+    {
+     "t": 23,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.1
+     }
+    },
+    {
+     "t": 24,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.8
+     }
+    },
+    {
+     "t": 25,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.1
+     }
+    },
+    {
+     "t": 26,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.8
+     }
+    },
+    {
+     "t": 27,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.1
+     }
+    },
+    {
+     "t": 28,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.8
+     }
+    },
+    {
+     "t": 29,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.1
+     }
+    },
+    {
+     "t": 30,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.8
+     }
+    },
+    {
+     "t": 31,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.1
+     }
+    },
+    {
+     "t": 32,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.8
+     }
+    },
+    {
+     "t": 33,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.1
+     }
+    },
+    {
+     "t": 34,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.8
+     }
+    },
+    {
+     "t": 35,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.1
+     }
+    },
+    {
+     "t": 36,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.8
+     }
+    },
+    {
+     "t": 37,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.1
+     }
+    },
+    {
+     "t": 38,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.8
+     }
+    },
+    {
+     "t": 39,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.1
+     }
+    }
+   ],
+   "expect": []
+  },
+  {
+   "name": "R-013 catalizador agotado",
+   "rule": "R-013",
+   "samples": [
+    {
+     "t": 0,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.8,
+      "o2_b1s2_v": 0.75
+     }
+    },
+    {
+     "t": 1,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.1,
+      "o2_b1s2_v": 0.15
+     }
+    },
+    {
+     "t": 2,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.8,
+      "o2_b1s2_v": 0.75
+     }
+    },
+    {
+     "t": 3,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.1,
+      "o2_b1s2_v": 0.15
+     }
+    },
+    {
+     "t": 4,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.8,
+      "o2_b1s2_v": 0.75
+     }
+    },
+    {
+     "t": 5,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.1,
+      "o2_b1s2_v": 0.15
+     }
+    },
+    {
+     "t": 6,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.8,
+      "o2_b1s2_v": 0.75
+     }
+    },
+    {
+     "t": 7,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.1,
+      "o2_b1s2_v": 0.15
+     }
+    },
+    {
+     "t": 8,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.8,
+      "o2_b1s2_v": 0.75
+     }
+    },
+    {
+     "t": 9,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.1,
+      "o2_b1s2_v": 0.15
+     }
+    },
+    {
+     "t": 10,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.8,
+      "o2_b1s2_v": 0.75
+     }
+    },
+    {
+     "t": 11,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.1,
+      "o2_b1s2_v": 0.15
+     }
+    },
+    {
+     "t": 12,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.8,
+      "o2_b1s2_v": 0.75
+     }
+    },
+    {
+     "t": 13,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.1,
+      "o2_b1s2_v": 0.15
+     }
+    },
+    {
+     "t": 14,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.8,
+      "o2_b1s2_v": 0.75
+     }
+    },
+    {
+     "t": 15,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.1,
+      "o2_b1s2_v": 0.15
+     }
+    },
+    {
+     "t": 16,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.8,
+      "o2_b1s2_v": 0.75
+     }
+    },
+    {
+     "t": 17,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.1,
+      "o2_b1s2_v": 0.15
+     }
+    },
+    {
+     "t": 18,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.8,
+      "o2_b1s2_v": 0.75
+     }
+    },
+    {
+     "t": 19,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.1,
+      "o2_b1s2_v": 0.15
+     }
+    },
+    {
+     "t": 20,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.8,
+      "o2_b1s2_v": 0.75
+     }
+    },
+    {
+     "t": 21,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.1,
+      "o2_b1s2_v": 0.15
+     }
+    },
+    {
+     "t": 22,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.8,
+      "o2_b1s2_v": 0.75
+     }
+    },
+    {
+     "t": 23,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.1,
+      "o2_b1s2_v": 0.15
+     }
+    },
+    {
+     "t": 24,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.8,
+      "o2_b1s2_v": 0.75
+     }
+    },
+    {
+     "t": 25,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.1,
+      "o2_b1s2_v": 0.15
+     }
+    },
+    {
+     "t": 26,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.8,
+      "o2_b1s2_v": 0.75
+     }
+    },
+    {
+     "t": 27,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.1,
+      "o2_b1s2_v": 0.15
+     }
+    },
+    {
+     "t": 28,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.8,
+      "o2_b1s2_v": 0.75
+     }
+    },
+    {
+     "t": 29,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.1,
+      "o2_b1s2_v": 0.15
+     }
+    },
+    {
+     "t": 30,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.8,
+      "o2_b1s2_v": 0.75
+     }
+    },
+    {
+     "t": 31,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.1,
+      "o2_b1s2_v": 0.15
+     }
+    },
+    {
+     "t": 32,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.8,
+      "o2_b1s2_v": 0.75
+     }
+    },
+    {
+     "t": 33,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.1,
+      "o2_b1s2_v": 0.15
+     }
+    },
+    {
+     "t": 34,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.8,
+      "o2_b1s2_v": 0.75
+     }
+    },
+    {
+     "t": 35,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.1,
+      "o2_b1s2_v": 0.15
+     }
+    },
+    {
+     "t": 36,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.8,
+      "o2_b1s2_v": 0.75
+     }
+    },
+    {
+     "t": 37,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.1,
+      "o2_b1s2_v": 0.15
+     }
+    },
+    {
+     "t": 38,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.8,
+      "o2_b1s2_v": 0.75
+     }
+    },
+    {
+     "t": 39,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.1,
+      "o2_b1s2_v": 0.15
+     }
+    }
+   ],
+   "expect": [
+    {
+     "t": 29,
+     "state": "open"
+    }
+   ]
+  },
+  {
+   "name": "R-013 catalizador sano",
+   "rule": "R-013",
+   "samples": [
+    {
+     "t": 0,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.8,
+      "o2_b1s2_v": 0.67
+     }
+    },
+    {
+     "t": 1,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.1,
+      "o2_b1s2_v": 0.65
+     }
+    },
+    {
+     "t": 2,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.8,
+      "o2_b1s2_v": 0.67
+     }
+    },
+    {
+     "t": 3,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.1,
+      "o2_b1s2_v": 0.65
+     }
+    },
+    {
+     "t": 4,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.8,
+      "o2_b1s2_v": 0.67
+     }
+    },
+    {
+     "t": 5,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.1,
+      "o2_b1s2_v": 0.65
+     }
+    },
+    {
+     "t": 6,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.8,
+      "o2_b1s2_v": 0.67
+     }
+    },
+    {
+     "t": 7,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.1,
+      "o2_b1s2_v": 0.65
+     }
+    },
+    {
+     "t": 8,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.8,
+      "o2_b1s2_v": 0.67
+     }
+    },
+    {
+     "t": 9,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.1,
+      "o2_b1s2_v": 0.65
+     }
+    },
+    {
+     "t": 10,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.8,
+      "o2_b1s2_v": 0.67
+     }
+    },
+    {
+     "t": 11,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.1,
+      "o2_b1s2_v": 0.65
+     }
+    },
+    {
+     "t": 12,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.8,
+      "o2_b1s2_v": 0.67
+     }
+    },
+    {
+     "t": 13,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.1,
+      "o2_b1s2_v": 0.65
+     }
+    },
+    {
+     "t": 14,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.8,
+      "o2_b1s2_v": 0.67
+     }
+    },
+    {
+     "t": 15,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.1,
+      "o2_b1s2_v": 0.65
+     }
+    },
+    {
+     "t": 16,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.8,
+      "o2_b1s2_v": 0.67
+     }
+    },
+    {
+     "t": 17,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.1,
+      "o2_b1s2_v": 0.65
+     }
+    },
+    {
+     "t": 18,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.8,
+      "o2_b1s2_v": 0.67
+     }
+    },
+    {
+     "t": 19,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.1,
+      "o2_b1s2_v": 0.65
+     }
+    },
+    {
+     "t": 20,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.8,
+      "o2_b1s2_v": 0.67
+     }
+    },
+    {
+     "t": 21,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.1,
+      "o2_b1s2_v": 0.65
+     }
+    },
+    {
+     "t": 22,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.8,
+      "o2_b1s2_v": 0.67
+     }
+    },
+    {
+     "t": 23,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.1,
+      "o2_b1s2_v": 0.65
+     }
+    },
+    {
+     "t": 24,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.8,
+      "o2_b1s2_v": 0.67
+     }
+    },
+    {
+     "t": 25,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.1,
+      "o2_b1s2_v": 0.65
+     }
+    },
+    {
+     "t": 26,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.8,
+      "o2_b1s2_v": 0.67
+     }
+    },
+    {
+     "t": 27,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.1,
+      "o2_b1s2_v": 0.65
+     }
+    },
+    {
+     "t": 28,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.8,
+      "o2_b1s2_v": 0.67
+     }
+    },
+    {
+     "t": 29,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.1,
+      "o2_b1s2_v": 0.65
+     }
+    },
+    {
+     "t": 30,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.8,
+      "o2_b1s2_v": 0.67
+     }
+    },
+    {
+     "t": 31,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.1,
+      "o2_b1s2_v": 0.65
+     }
+    },
+    {
+     "t": 32,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.8,
+      "o2_b1s2_v": 0.67
+     }
+    },
+    {
+     "t": 33,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.1,
+      "o2_b1s2_v": 0.65
+     }
+    },
+    {
+     "t": 34,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.8,
+      "o2_b1s2_v": 0.67
+     }
+    },
+    {
+     "t": 35,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.1,
+      "o2_b1s2_v": 0.65
+     }
+    },
+    {
+     "t": 36,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.8,
+      "o2_b1s2_v": 0.67
+     }
+    },
+    {
+     "t": 37,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.1,
+      "o2_b1s2_v": 0.65
+     }
+    },
+    {
+     "t": 38,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.8,
+      "o2_b1s2_v": 0.67
+     }
+    },
+    {
+     "t": 39,
+     "v": {
+      "coolant_c": 88,
+      "fuel_sys_status": 2,
+      "speed_kmh": 60,
+      "rpm": 2200,
+      "o2_b1s1_v": 0.1,
+      "o2_b1s2_v": 0.65
+     }
+    }
+   ],
+   "expect": []
+  },
+  {
+   "name": "R-014 termostato abierto",
+   "rule": "R-014",
+   "samples": [
+    {
+     "t": 0,
+     "v": {
+      "rpm": 1500,
+      "coolant_c": 60
+     }
+    },
+    {
+     "t": 60,
+     "v": {
+      "rpm": 1500,
+      "coolant_c": 60
+     }
+    },
+    {
+     "t": 120,
+     "v": {
+      "rpm": 1500,
+      "coolant_c": 61
+     }
+    },
+    {
+     "t": 180,
+     "v": {
+      "rpm": 1500,
+      "coolant_c": 61
+     }
+    },
+    {
+     "t": 240,
+     "v": {
+      "rpm": 1500,
+      "coolant_c": 62
+     }
+    },
+    {
+     "t": 300,
+     "v": {
+      "rpm": 1500,
+      "coolant_c": 63
+     }
+    },
+    {
+     "t": 360,
+     "v": {
+      "rpm": 1500,
+      "coolant_c": 63
+     }
+    },
+    {
+     "t": 420,
+     "v": {
+      "rpm": 1500,
+      "coolant_c": 64
+     }
+    },
+    {
+     "t": 480,
+     "v": {
+      "rpm": 1500,
+      "coolant_c": 64
+     }
+    },
+    {
+     "t": 540,
+     "v": {
+      "rpm": 1500,
+      "coolant_c": 65
+     }
+    },
+    {
+     "t": 600,
+     "v": {
+      "rpm": 1500,
+      "coolant_c": 66
+     }
+    },
+    {
+     "t": 660,
+     "v": {
+      "rpm": 1500,
+      "coolant_c": 66
+     }
+    },
+    {
+     "t": 720,
+     "v": {
+      "rpm": 1500,
+      "coolant_c": 67
+     }
+    },
+    {
+     "t": 780,
+     "v": {
+      "rpm": 1500,
+      "coolant_c": 67
+     }
+    },
+    {
+     "t": 840,
+     "v": {
+      "rpm": 1500,
+      "coolant_c": 68
+     }
+    },
+    {
+     "t": 900,
+     "v": {
+      "rpm": 1500,
+      "coolant_c": 69
+     }
+    },
+    {
+     "t": 960,
+     "v": {
+      "rpm": 1500,
+      "coolant_c": 69
+     }
+    },
+    {
+     "t": 1020,
+     "v": {
+      "rpm": 1500,
+      "coolant_c": 70
+     }
+    },
+    {
+     "t": 1080,
+     "v": {
+      "rpm": 1500,
+      "coolant_c": 76
+     }
+    },
+    {
+     "t": 1140,
+     "v": {
+      "rpm": 1500,
+      "coolant_c": 80
+     }
+    }
+   ],
+   "expect": [
+    {
+     "t": 900,
+     "state": "open"
+    },
+    {
+     "t": 1080,
+     "state": "closed"
+    }
+   ]
+  },
+  {
+   "name": "R-015 ralentí alto",
+   "rule": "R-015",
+   "samples": [
+    {
+     "t": 0,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 1200
+     }
+    },
+    {
+     "t": 5,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 1200
+     }
+    },
+    {
+     "t": 10,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 1200
+     }
+    },
+    {
+     "t": 15,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 1200
+     }
+    },
+    {
+     "t": 20,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 1200
+     }
+    },
+    {
+     "t": 25,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 1200
+     }
+    },
+    {
+     "t": 30,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 1200
+     }
+    },
+    {
+     "t": 35,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 1200
+     }
+    },
+    {
+     "t": 40,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 1200
+     }
+    },
+    {
+     "t": 45,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 1200
+     }
+    },
+    {
+     "t": 50,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 1200
+     }
+    },
+    {
+     "t": 55,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 1200
+     }
+    },
+    {
+     "t": 60,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 1200
+     }
+    },
+    {
+     "t": 65,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 750
+     }
+    },
+    {
+     "t": 70,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 750
+     }
+    },
+    {
+     "t": 75,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 750
+     }
+    },
+    {
+     "t": 80,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 750
+     }
+    },
+    {
+     "t": 85,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 750
+     }
+    },
+    {
+     "t": 90,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 750
+     }
+    },
+    {
+     "t": 95,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 750
+     }
+    },
+    {
+     "t": 100,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 750
+     }
+    },
+    {
+     "t": 105,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 750
+     }
+    },
+    {
+     "t": 110,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 750
+     }
+    },
+    {
+     "t": 115,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 750
+     }
+    },
+    {
+     "t": 120,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 750
+     }
+    },
+    {
+     "t": 125,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 750
+     }
+    },
+    {
+     "t": 130,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 750
+     }
+    },
+    {
+     "t": 135,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 750
+     }
+    },
+    {
+     "t": 140,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 750
+     }
+    },
+    {
+     "t": 145,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 750
+     }
+    },
+    {
+     "t": 150,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 750
+     }
+    }
+   ],
+   "expect": [
+    {
+     "t": 30,
+     "state": "open"
+    },
+    {
+     "t": 125,
+     "state": "closed"
+    }
+   ]
+  },
+  {
+   "name": "R-016 ralentí inestable",
+   "rule": "R-016",
+   "samples": [
+    {
+     "t": 0,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 850
+     }
+    },
+    {
+     "t": 2,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 650
+     }
+    },
+    {
+     "t": 4,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 850
+     }
+    },
+    {
+     "t": 6,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 650
+     }
+    },
+    {
+     "t": 8,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 850
+     }
+    },
+    {
+     "t": 10,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 650
+     }
+    },
+    {
+     "t": 12,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 850
+     }
+    },
+    {
+     "t": 14,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 650
+     }
+    },
+    {
+     "t": 16,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 850
+     }
+    },
+    {
+     "t": 18,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 650
+     }
+    },
+    {
+     "t": 20,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 850
+     }
+    },
+    {
+     "t": 22,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 650
+     }
+    },
+    {
+     "t": 24,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 850
+     }
+    },
+    {
+     "t": 26,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 650
+     }
+    },
+    {
+     "t": 28,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 850
+     }
+    },
+    {
+     "t": 30,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 650
+     }
+    },
+    {
+     "t": 32,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 850
+     }
+    },
+    {
+     "t": 34,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 650
+     }
+    },
+    {
+     "t": 36,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 850
+     }
+    },
+    {
+     "t": 38,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 650
+     }
+    },
+    {
+     "t": 40,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 850
+     }
+    },
+    {
+     "t": 42,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 650
+     }
+    },
+    {
+     "t": 44,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 850
+     }
+    },
+    {
+     "t": 46,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 650
+     }
+    },
+    {
+     "t": 48,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 850
+     }
+    },
+    {
+     "t": 50,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 650
+     }
+    },
+    {
+     "t": 52,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 850
+     }
+    },
+    {
+     "t": 54,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 650
+     }
+    },
+    {
+     "t": 56,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 850
+     }
+    },
+    {
+     "t": 58,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 650
+     }
+    },
+    {
+     "t": 60,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 850
+     }
+    },
+    {
+     "t": 62,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 650
+     }
+    },
+    {
+     "t": 64,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 850
+     }
+    },
+    {
+     "t": 66,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 650
+     }
+    },
+    {
+     "t": 68,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 850
+     }
+    },
+    {
+     "t": 70,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 650
+     }
+    },
+    {
+     "t": 72,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 850
+     }
+    },
+    {
+     "t": 74,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 650
+     }
+    },
+    {
+     "t": 76,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 850
+     }
+    },
+    {
+     "t": 78,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 650
+     }
+    },
+    {
+     "t": 80,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 850
+     }
+    },
+    {
+     "t": 82,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 650
+     }
+    },
+    {
+     "t": 84,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 850
+     }
+    },
+    {
+     "t": 86,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 650
+     }
+    },
+    {
+     "t": 88,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 850
+     }
+    },
+    {
+     "t": 90,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 650
+     }
+    }
+   ],
+   "expect": [
+    {
+     "t": 60,
+     "state": "open"
+    }
+   ]
+  },
+  {
+   "name": "R-016 ralentí estable",
+   "rule": "R-016",
+   "samples": [
+    {
+     "t": 0,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 760
+     }
+    },
+    {
+     "t": 2,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 740
+     }
+    },
+    {
+     "t": 4,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 760
+     }
+    },
+    {
+     "t": 6,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 740
+     }
+    },
+    {
+     "t": 8,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 760
+     }
+    },
+    {
+     "t": 10,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 740
+     }
+    },
+    {
+     "t": 12,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 760
+     }
+    },
+    {
+     "t": 14,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 740
+     }
+    },
+    {
+     "t": 16,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 760
+     }
+    },
+    {
+     "t": 18,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 740
+     }
+    },
+    {
+     "t": 20,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 760
+     }
+    },
+    {
+     "t": 22,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 740
+     }
+    },
+    {
+     "t": 24,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 760
+     }
+    },
+    {
+     "t": 26,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 740
+     }
+    },
+    {
+     "t": 28,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 760
+     }
+    },
+    {
+     "t": 30,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 740
+     }
+    },
+    {
+     "t": 32,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 760
+     }
+    },
+    {
+     "t": 34,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 740
+     }
+    },
+    {
+     "t": 36,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 760
+     }
+    },
+    {
+     "t": 38,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 740
+     }
+    },
+    {
+     "t": 40,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 760
+     }
+    },
+    {
+     "t": 42,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 740
+     }
+    },
+    {
+     "t": 44,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 760
+     }
+    },
+    {
+     "t": 46,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 740
+     }
+    },
+    {
+     "t": 48,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 760
+     }
+    },
+    {
+     "t": 50,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 740
+     }
+    },
+    {
+     "t": 52,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 760
+     }
+    },
+    {
+     "t": 54,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 740
+     }
+    },
+    {
+     "t": 56,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 760
+     }
+    },
+    {
+     "t": 58,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 740
+     }
+    },
+    {
+     "t": 60,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 760
+     }
+    },
+    {
+     "t": 62,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 740
+     }
+    },
+    {
+     "t": 64,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 760
+     }
+    },
+    {
+     "t": 66,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 740
+     }
+    },
+    {
+     "t": 68,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 760
+     }
+    },
+    {
+     "t": 70,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 740
+     }
+    },
+    {
+     "t": 72,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 760
+     }
+    },
+    {
+     "t": 74,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 740
+     }
+    },
+    {
+     "t": 76,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 760
+     }
+    },
+    {
+     "t": 78,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 740
+     }
+    },
+    {
+     "t": 80,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 760
+     }
+    },
+    {
+     "t": 82,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 740
+     }
+    },
+    {
+     "t": 84,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 760
+     }
+    },
+    {
+     "t": 86,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 740
+     }
+    },
+    {
+     "t": 88,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 760
+     }
+    },
+    {
+     "t": 90,
+     "v": {
+      "speed_kmh": 0,
+      "coolant_c": 85,
+      "rpm": 740
+     }
+    }
+   ],
+   "expect": []
+  },
+  {
+   "name": "R-017 exceso de velocidad",
+   "rule": "R-017",
+   "samples": [
+    {
+     "t": 0,
+     "v": {
+      "speed_kmh": 90
+     }
+    },
+    {
+     "t": 5,
+     "v": {
+      "speed_kmh": 105
+     }
+    },
+    {
+     "t": 10,
+     "v": {
+      "speed_kmh": 110
+     }
+    },
+    {
+     "t": 15,
+     "v": {
+      "speed_kmh": 95
+     }
+    },
+    {
+     "t": 20,
+     "v": {
+      "speed_kmh": 104
+     }
+    },
+    {
+     "t": 25,
+     "v": {
+      "speed_kmh": 90
+     }
+    },
+    {
+     "t": 80,
+     "v": {
+      "speed_kmh": 102
+     }
+    }
+   ],
+   "expect": [
+    {
+     "t": 5,
+     "state": "event"
+    },
+    {
+     "t": 80,
+     "state": "event"
+    }
+   ]
+  },
+  {
+   "name": "R-018 acelerón en frío",
+   "rule": "R-018",
+   "samples": [
+    {
+     "t": 0,
+     "v": {
+      "rpm": 2000,
+      "coolant_c": 40
+     }
+    },
+    {
+     "t": 2,
+     "v": {
+      "rpm": 3600,
+      "coolant_c": 40
+     }
+    },
+    {
+     "t": 4,
+     "v": {
+      "rpm": 3000,
+      "coolant_c": 40
+     }
+    },
+    {
+     "t": 6,
+     "v": {
+      "rpm": 3700,
+      "coolant_c": 40
+     }
+    },
+    {
+     "t": 40,
+     "v": {
+      "rpm": 2000,
+      "coolant_c": 45
+     }
+    },
+    {
+     "t": 42,
+     "v": {
+      "rpm": 3800,
+      "coolant_c": 45
+     }
+    },
+    {
+     "t": 50,
+     "v": {
+      "rpm": 4000,
+      "coolant_c": 65
+     }
+    }
+   ],
+   "expect": [
+    {
+     "t": 2,
+     "state": "event"
+    },
+    {
+     "t": 42,
+     "state": "event"
+    }
+   ]
+  },
+  {
+   "name": "R-019 ralentí prolongado",
+   "rule": "R-019",
+   "samples": [
+    {
+     "t": 0,
+     "v": {
+      "rpm": 750,
+      "speed_kmh": 0
+     }
+    },
+    {
+     "t": 30,
+     "v": {
+      "rpm": 750,
+      "speed_kmh": 0
+     }
+    },
+    {
+     "t": 60,
+     "v": {
+      "rpm": 750,
+      "speed_kmh": 0
+     }
+    },
+    {
+     "t": 90,
+     "v": {
+      "rpm": 750,
+      "speed_kmh": 0
+     }
+    },
+    {
+     "t": 120,
+     "v": {
+      "rpm": 750,
+      "speed_kmh": 0
+     }
+    },
+    {
+     "t": 150,
+     "v": {
+      "rpm": 750,
+      "speed_kmh": 0
+     }
+    },
+    {
+     "t": 180,
+     "v": {
+      "rpm": 750,
+      "speed_kmh": 0
+     }
+    },
+    {
+     "t": 210,
+     "v": {
+      "rpm": 750,
+      "speed_kmh": 0
+     }
+    },
+    {
+     "t": 240,
+     "v": {
+      "rpm": 750,
+      "speed_kmh": 0
+     }
+    },
+    {
+     "t": 270,
+     "v": {
+      "rpm": 750,
+      "speed_kmh": 0
+     }
+    },
+    {
+     "t": 300,
+     "v": {
+      "rpm": 750,
+      "speed_kmh": 0
+     }
+    },
+    {
+     "t": 330,
+     "v": {
+      "rpm": 750,
+      "speed_kmh": 0
+     }
+    },
+    {
+     "t": 360,
+     "v": {
+      "rpm": 750,
+      "speed_kmh": 0
+     }
+    },
+    {
+     "t": 390,
+     "v": {
+      "rpm": 750,
+      "speed_kmh": 0
+     }
+    },
+    {
+     "t": 420,
+     "v": {
+      "rpm": 750,
+      "speed_kmh": 0
+     }
+    },
+    {
+     "t": 450,
+     "v": {
+      "rpm": 750,
+      "speed_kmh": 0
+     }
+    },
+    {
+     "t": 480,
+     "v": {
+      "rpm": 750,
+      "speed_kmh": 0
+     }
+    },
+    {
+     "t": 510,
+     "v": {
+      "rpm": 750,
+      "speed_kmh": 0
+     }
+    },
+    {
+     "t": 540,
+     "v": {
+      "rpm": 750,
+      "speed_kmh": 0
+     }
+    },
+    {
+     "t": 570,
+     "v": {
+      "rpm": 750,
+      "speed_kmh": 0
+     }
+    },
+    {
+     "t": 600,
+     "v": {
+      "rpm": 750,
+      "speed_kmh": 0
+     }
+    },
+    {
+     "t": 630,
+     "v": {
+      "rpm": 750,
+      "speed_kmh": 0
+     }
+    },
+    {
+     "t": 660,
+     "v": {
+      "rpm": 750,
+      "speed_kmh": 0
+     }
+    },
+    {
+     "t": 690,
+     "v": {
+      "rpm": 750,
+      "speed_kmh": 0
+     }
+    },
+    {
+     "t": 720,
+     "v": {
+      "rpm": 1800,
+      "speed_kmh": 40
+     }
+    },
+    {
+     "t": 780,
+     "v": {
+      "rpm": 1800,
+      "speed_kmh": 40
+     }
+    },
+    {
+     "t": 840,
+     "v": {
+      "rpm": 1800,
+      "speed_kmh": 40
+     }
+    },
+    {
+     "t": 900,
+     "v": {
+      "rpm": 1800,
+      "speed_kmh": 40
+     }
+    },
+    {
+     "t": 960,
+     "v": {
+      "rpm": 1800,
+      "speed_kmh": 40
+     }
+    },
+    {
+     "t": 1020,
+     "v": {
+      "rpm": 1800,
+      "speed_kmh": 40
+     }
+    },
+    {
+     "t": 1080,
+     "v": {
+      "rpm": 1800,
+      "speed_kmh": 40
+     }
+    },
+    {
+     "t": 1140,
+     "v": {
+      "rpm": 1800,
+      "speed_kmh": 40
+     }
+    },
+    {
+     "t": 1200,
+     "v": {
+      "rpm": 1800,
+      "speed_kmh": 40
+     }
+    },
+    {
+     "t": 1260,
+     "v": {
+      "rpm": 1800,
+      "speed_kmh": 40
+     }
+    },
+    {
+     "t": 1320,
+     "v": {
+      "rpm": 1800,
+      "speed_kmh": 40
+     }
+    },
+    {
+     "t": 1380,
+     "v": {
+      "rpm": 1800,
+      "speed_kmh": 40
+     }
+    },
+    {
+     "t": 1440,
+     "v": {
+      "rpm": 1800,
+      "speed_kmh": 40
+     }
+    },
+    {
+     "t": 1500,
+     "v": {
+      "rpm": 1800,
+      "speed_kmh": 40
+     }
+    },
+    {
+     "t": 1560,
+     "v": {
+      "rpm": 1800,
+      "speed_kmh": 40
+     }
+    },
+    {
+     "t": 1620,
+     "v": {
+      "rpm": 1800,
+      "speed_kmh": 40
+     }
+    },
+    {
+     "t": 1680,
+     "v": {
+      "rpm": 1800,
+      "speed_kmh": 40
+     }
+    },
+    {
+     "t": 1740,
+     "v": {
+      "rpm": 1800,
+      "speed_kmh": 40
+     }
+    },
+    {
+     "t": 1800,
+     "v": {
+      "rpm": 1800,
+      "speed_kmh": 40
+     }
+    },
+    {
+     "t": 1860,
+     "v": {
+      "rpm": 1800,
+      "speed_kmh": 40
+     }
+    },
+    {
+     "t": 1920,
+     "v": {
+      "rpm": 1800,
+      "speed_kmh": 40
+     }
+    },
+    {
+     "t": 1980,
+     "v": {
+      "rpm": 1800,
+      "speed_kmh": 40
+     }
+    }
+   ],
+   "expect": [
+    {
+     "t": 600,
+     "state": "open"
+    },
+    {
+     "t": 1920,
+     "state": "closed"
+    }
+   ]
+  }
+ ]
+}

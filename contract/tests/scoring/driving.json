@@ -1,0 +1,195 @@
+{
+ "score": [
+  {
+   "name": "viaje limpio",
+   "distance_km": 50,
+   "counts": {
+    "harsh_accel": 0,
+    "harsh_brake": 0,
+    "cold_high_rpm": 0,
+    "overspeed_min": 0,
+    "idle_min_over_3": 0
+   },
+   "score": 100.0
+  },
+  {
+   "name": "un acelerón en 100 km",
+   "distance_km": 100,
+   "counts": {
+    "harsh_accel": 1,
+    "harsh_brake": 0,
+    "cold_high_rpm": 0,
+    "overspeed_min": 0,
+    "idle_min_over_3": 0
+   },
+   "score": 96.0
+  },
+  {
+   "name": "mixto en 20 km",
+   "distance_km": 20,
+   "counts": {
+    "harsh_accel": 2,
+    "harsh_brake": 1,
+    "cold_high_rpm": 0,
+    "overspeed_min": 1.5,
+    "idle_min_over_3": 4
+   },
+   "score": 17.5
+  },
+  {
+   "name": "viaje corto usa 5 km",
+   "distance_km": 2,
+   "counts": {
+    "harsh_accel": 0,
+    "harsh_brake": 1,
+    "cold_high_rpm": 0,
+    "overspeed_min": 0,
+    "idle_min_over_3": 0
+   },
+   "score": 0.0
+  },
+  {
+   "name": "viaje corto suave",
+   "distance_km": 1,
+   "counts": {
+    "harsh_accel": 0,
+    "harsh_brake": 0,
+    "cold_high_rpm": 1,
+    "overspeed_min": 0,
+    "idle_min_over_3": 0
+   },
+   "score": 40.0
+  }
+ ],
+ "idle_minutes_over_3": [
+  {
+   "episodes_s": [
+    120,
+    300,
+    600
+   ],
+   "minutes": 9.0
+  },
+  {
+   "episodes_s": [
+    179,
+    180
+   ],
+   "minutes": 0.0
+  }
+ ],
+ "harsh_events": [
+  {
+   "name": "acelerón y frenada",
+   "samples": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     12
+    ],
+    [
+     2,
+     25
+    ],
+    [
+     3,
+     30
+    ],
+    [
+     4,
+     30
+    ],
+    [
+     5,
+     15
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     7,
+     0
+    ]
+   ],
+   "events": [
+    {
+     "t": 1,
+     "type": "HARSH_ACCEL",
+     "accel_kmhps": 12.0
+    },
+    {
+     "t": 5,
+     "type": "HARSH_BRAKE",
+     "accel_kmhps": -15.0
+    }
+   ]
+  },
+  {
+   "name": "suave",
+   "samples": [
+    [
+     0,
+     0
+    ],
+    [
+     1.5,
+     9
+    ],
+    [
+     3,
+     18
+    ],
+    [
+     4.5,
+     27
+    ]
+   ],
+   "events": []
+  },
+  {
+   "name": "separación de 3 s por tipo",
+   "samples": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     11
+    ],
+    [
+     2,
+     22
+    ],
+    [
+     3,
+     33
+    ],
+    [
+     4,
+     44
+    ],
+    [
+     5,
+     55
+    ]
+   ],
+   "events": [
+    {
+     "t": 1,
+     "type": "HARSH_ACCEL",
+     "accel_kmhps": 11.0
+    },
+    {
+     "t": 4,
+     "type": "HARSH_ACCEL",
+     "accel_kmhps": 11.0
+    }
+   ]
+  }
+ ]
+}
