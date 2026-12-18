@@ -1,0 +1,750 @@
+{
+"version": 1,
+"codes": {
+"P0100": {
+"t": "Falla en el circuito del sensor de flujo de aire (MAF)",
+"s": "engine",
+"sev": 2,
+"next": "Revisa el conector del MAF y la manguera entre el filtro y el cuerpo de aceleración.",
+"causes": [
+"Conector flojo o sulfatado",
+"Sensor MAF dañado",
+"Cableado cortado"
+]
+},
+"P0101": {
+"t": "Lectura del sensor MAF fuera de rango",
+"s": "engine",
+"sev": 2,
+"next": "Limpia el sensor MAF con limpiador específico y revisa fugas de aire después del sensor.",
+"causes": [
+"MAF sucio",
+"Fuga de aire en la admisión",
+"Filtro de aire tapado"
+]
+},
+"P0102": {
+"t": "Señal baja del sensor MAF",
+"s": "engine",
+"sev": 2,
+"next": "Revisa el conector y el cableado del MAF.",
+"causes": [
+"Conector desconectado",
+"Cable a masa",
+"MAF dañado"
+]
+},
+"P0110": {
+"t": "Falla en el sensor de temperatura de admisión",
+"s": "engine",
+"sev": 1,
+"next": "Revisa el conector del sensor de temperatura de aire.",
+"causes": [
+"Sensor IAT dañado",
+"Conector suelto"
+]
+},
+"P0115": {
+"t": "Falla en el sensor de temperatura del refrigerante",
+"s": "cooling",
+"sev": 3,
+"next": "Haz revisar el sensor de temperatura pronto: sin él el ventilador puede no encender.",
+"causes": [
+"Sensor de temperatura dañado",
+"Cableado",
+"Conector sulfatado"
+]
+},
+"P0116": {
+"t": "Lectura del sensor de temperatura del refrigerante fuera de rango",
+"s": "cooling",
+"sev": 2,
+"next": "Revisa el nivel de refrigerante y el termostato.",
+"causes": [
+"Termostato pegado",
+"Sensor dañado",
+"Nivel bajo de refrigerante"
+]
+},
+"P0120": {
+"t": "Falla en el sensor de posición del acelerador (TPS)",
+"s": "engine",
+"sev": 3,
+"next": "Conduce con cuidado y haz revisar el TPS; el motor puede perder potencia.",
+"causes": [
+"TPS dañado",
+"Conector",
+"Cuerpo de aceleración sucio"
+]
+},
+"P0125": {
+"t": "El motor tarda demasiado en calentar para el control de mezcla",
+"s": "cooling",
+"sev": 1,
+"next": "Probablemente el termostato está abierto; cámbialo en el próximo servicio.",
+"causes": [
+"Termostato pegado abierto",
+"Sensor de temperatura"
+]
+},
+"P0128": {
+"t": "Temperatura del refrigerante por debajo de la del termostato",
+"s": "cooling",
+"sev": 1,
+"next": "Cambia el termostato; baja el consumo y mejora la calefacción.",
+"causes": [
+"Termostato pegado abierto",
+"Sensor de temperatura"
+]
+},
+"P0130": {
+"t": "Falla en el circuito de la sonda lambda delantera",
+"s": "emissions",
+"sev": 2,
+"next": "Haz revisar la sonda lambda delantera y su cableado.",
+"causes": [
+"Sonda dañada",
+"Cableado quemado por el escape",
+"Fuga de escape"
+]
+},
+"P0133": {
+"t": "Respuesta lenta de la sonda lambda delantera",
+"s": "emissions",
+"sev": 2,
+"next": "La sonda delantera está envejecida; cámbiala para recuperar consumo.",
+"causes": [
+"Sonda envejecida",
+"Fuga de escape antes de la sonda",
+"Contaminación por aceite o refrigerante"
+]
+},
+"P0134": {
+"t": "Sin actividad en la sonda lambda delantera",
+"s": "emissions",
+"sev": 2,
+"next": "Revisa el calentador y el conector de la sonda delantera.",
+"causes": [
+"Sonda dañada",
+"Calentador abierto",
+"Conector"
+]
+},
+"P0135": {
+"t": "Falla en el calentador de la sonda lambda delantera",
+"s": "emissions",
+"sev": 2,
+"next": "Revisa el fusible del calentador y la sonda.",
+"causes": [
+"Calentador de la sonda abierto",
+"Fusible quemado",
+"Cableado"
+]
+},
+"P0136": {
+"t": "Falla en el circuito de la sonda lambda trasera",
+"s": "emissions",
+"sev": 1,
+"next": "Haz revisar la sonda trasera y su cableado.",
+"causes": [
+"Sonda trasera dañada",
+"Cableado"
+]
+},
+"P0141": {
+"t": "Falla en el calentador de la sonda lambda trasera",
+"s": "emissions",
+"sev": 1,
+"next": "Revisa el calentador de la sonda trasera.",
+"causes": [
+"Calentador abierto",
+"Fusible",
+"Cableado"
+]
+},
+"P0171": {
+"t": "Mezcla demasiado pobre (banco 1)",
+"s": "engine",
+"sev": 2,
+"next": "Busca fugas de vacío, limpia el sensor MAF y revisa la presión de combustible.",
+"causes": [
+"Fuga de vacío o manguera rota",
+"Sensor MAF sucio",
+"Bomba o filtro de combustible débil",
+"Inyectores tapados"
+]
+},
+"P0172": {
+"t": "Mezcla demasiado rica (banco 1)",
+"s": "engine",
+"sev": 2,
+"next": "Revisa inyectores, el regulador de presión y el filtro de aire.",
+"causes": [
+"Inyector que gotea",
+"Regulador de presión dañado",
+"Filtro de aire tapado",
+"Sensor MAF defectuoso"
+]
+},
+"P0174": {
+"t": "Mezcla demasiado pobre (banco 2)",
+"s": "engine",
+"sev": 2,
+"next": "Busca fugas de vacío y revisa la presión de combustible.",
+"causes": [
+"Fuga de vacío",
+"MAF sucio",
+"Presión de combustible baja"
+]
+},
+"P0175": {
+"t": "Mezcla demasiado rica (banco 2)",
+"s": "engine",
+"sev": 2,
+"next": "Revisa inyectores y el regulador de presión.",
+"causes": [
+"Inyector que gotea",
+"Regulador de presión"
+]
+},
+"P0300": {
+"t": "Fallo de encendido aleatorio en varios cilindros",
+"s": "engine",
+"sev": 3,
+"next": "Evita acelerar fuerte y revisa bujías, cables y bobinas pronto; puede dañar el catalizador.",
+"causes": [
+"Bujías gastadas",
+"Cables o bobinas",
+"Fuga de vacío",
+"Combustible de mala calidad"
+]
+},
+"P0301": {
+"t": "Fallo de encendido en el cilindro 1",
+"s": "engine",
+"sev": 3,
+"next": "Revisa la bujía y la bobina del cilindro 1; intercámbialas con otro cilindro para ver si el fallo se mueve.",
+"causes": [
+"Bujía gastada",
+"Bobina o cable dañado",
+"Inyector tapado",
+"Baja compresión"
+]
+},
+"P0302": {
+"t": "Fallo de encendido en el cilindro 2",
+"s": "engine",
+"sev": 3,
+"next": "Revisa la bujía y la bobina del cilindro 2; intercámbialas con otro cilindro para ver si el fallo se mueve.",
+"causes": [
+"Bujía gastada",
+"Bobina o cable dañado",
+"Inyector tapado",
+"Baja compresión"
+]
+},
+"P0303": {
+"t": "Fallo de encendido en el cilindro 3",
+"s": "engine",
+"sev": 3,
+"next": "Revisa la bujía y la bobina del cilindro 3; intercámbialas con otro cilindro para ver si el fallo se mueve.",
+"causes": [
+"Bujía gastada",
+"Bobina o cable dañado",
+"Inyector tapado",
+"Baja compresión"
+]
+},
+"P0304": {
+"t": "Fallo de encendido en el cilindro 4",
+"s": "engine",
+"sev": 3,
+"next": "Revisa la bujía y la bobina del cilindro 4; intercámbialas con otro cilindro para ver si el fallo se mueve.",
+"causes": [
+"Bujía gastada",
+"Bobina o cable dañado",
+"Inyector tapado",
+"Baja compresión"
+]
+},
+"P0305": {
+"t": "Fallo de encendido en el cilindro 5",
+"s": "engine",
+"sev": 3,
+"next": "Revisa la bujía y la bobina del cilindro 5; intercámbialas con otro cilindro para ver si el fallo se mueve.",
+"causes": [
+"Bujía gastada",
+"Bobina o cable dañado",
+"Inyector tapado",
+"Baja compresión"
+]
+},
+"P0306": {
+"t": "Fallo de encendido en el cilindro 6",
+"s": "engine",
+"sev": 3,
+"next": "Revisa la bujía y la bobina del cilindro 6; intercámbialas con otro cilindro para ver si el fallo se mueve.",
+"causes": [
+"Bujía gastada",
+"Bobina o cable dañado",
+"Inyector tapado",
+"Baja compresión"
+]
+},
+"P0325": {
+"t": "Falla en el sensor de detonación",
+"s": "engine",
+"sev": 2,
+"next": "Haz revisar el sensor de detonación; usa la gasolina recomendada.",
+"causes": [
+"Sensor de detonación dañado",
+"Cableado"
+]
+},
+"P0335": {
+"t": "Falla en el sensor de posición del cigüeñal",
+"s": "engine",
+"sev": 4,
+"next": "El motor puede apagarse en marcha. Haz revisar el sensor del cigüeñal hoy.",
+"causes": [
+"Sensor CKP dañado",
+"Cableado",
+"Rueda fónica dañada"
+]
+},
+"P0340": {
+"t": "Falla en el sensor de posición del árbol de levas",
+"s": "engine",
+"sev": 3,
+"next": "Haz revisar el sensor del árbol de levas pronto; puede costar arrancar.",
+"causes": [
+"Sensor CMP dañado",
+"Cableado",
+"Distribución desfasada"
+]
+},
+"P0400": {
+"t": "Falla en el sistema de recirculación de gases (EGR)",
+"s": "emissions",
+"sev": 1,
+"next": "Haz limpiar o revisar la válvula EGR.",
+"causes": [
+"Válvula EGR sucia",
+"Conductos tapados"
+]
+},
+"P0401": {
+"t": "Flujo insuficiente de recirculación de gases (EGR)",
+"s": "emissions",
+"sev": 1,
+"next": "Limpia la válvula EGR y sus conductos.",
+"causes": [
+"Carbonilla en la EGR",
+"Válvula EGR dañada"
+]
+},
+"P0420": {
+"t": "Eficiencia del catalizador por debajo del umbral (banco 1)",
+"s": "emissions",
+"sev": 2,
+"next": "Revisa primero la sonda trasera y fugas de escape; si están bien, el catalizador está agotado.",
+"causes": [
+"Catalizador agotado",
+"Sonda lambda trasera dañada",
+"Fuga de escape"
+]
+},
+"P0430": {
+"t": "Eficiencia del catalizador por debajo del umbral (banco 2)",
+"s": "emissions",
+"sev": 2,
+"next": "Revisa sondas y fugas de escape antes de cambiar el catalizador.",
+"causes": [
+"Catalizador agotado",
+"Sonda lambda",
+"Fuga de escape"
+]
+},
+"P0440": {
+"t": "Falla en el sistema de control de vapores de combustible (EVAP)",
+"s": "emissions",
+"sev": 1,
+"next": "Revisa que la tapa del tanque cierre bien.",
+"causes": [
+"Tapa del tanque floja",
+"Manguera EVAP rota",
+"Válvula de purga"
+]
+},
+"P0441": {
+"t": "Flujo incorrecto de purga del sistema EVAP",
+"s": "emissions",
+"sev": 1,
+"next": "Revisa la válvula de purga y sus mangueras.",
+"causes": [
+"Válvula de purga dañada",
+"Manguera rota"
+]
+},
+"P0442": {
+"t": "Fuga pequeña en el sistema EVAP",
+"s": "emissions",
+"sev": 1,
+"next": "Revisa la tapa del tanque y las mangueras del canister.",
+"causes": [
+"Tapa del tanque",
+"Manguera agrietada"
+]
+},
+"P0446": {
+"t": "Falla en el control de ventilación del sistema EVAP",
+"s": "emissions",
+"sev": 1,
+"next": "Revisa la válvula de ventilación del canister.",
+"causes": [
+"Válvula de ventilación",
+"Canister saturado"
+]
+},
+"P0455": {
+"t": "Fuga grande en el sistema EVAP",
+"s": "emissions",
+"sev": 1,
+"next": "Revisa que la tapa del tanque esté puesta y cerrada.",
+"causes": [
+"Tapa del tanque abierta o ausente",
+"Manguera desconectada"
+]
+},
+"P0500": {
+"t": "Falla en el sensor de velocidad del vehículo",
+"s": "engine",
+"sev": 2,
+"next": "Haz revisar el sensor de velocidad; puede afectar al velocímetro y a los cambios.",
+"causes": [
+"Sensor VSS dañado",
+"Cableado"
+]
+},
+"P0505": {
+"t": "Falla en el control de ralentí",
+"s": "engine",
+"sev": 2,
+"next": "Limpia el cuerpo de aceleración y la válvula de ralentí.",
+"causes": [
+"Válvula IAC sucia o dañada",
+"Fuga de vacío"
+]
+},
+"P0506": {
+"t": "Ralentí más bajo de lo esperado",
+"s": "engine",
+"sev": 1,
+"next": "Limpia el cuerpo de aceleración y la válvula de ralentí.",
+"causes": [
+"Cuerpo de aceleración sucio",
+"Válvula IAC"
+]
+},
+"P0507": {
+"t": "Ralentí más alto de lo esperado",
+"s": "engine",
+"sev": 1,
+"next": "Busca fugas de vacío y limpia la válvula de ralentí.",
+"causes": [
+"Fuga de vacío",
+"Válvula IAC pegada"
+]
+},
+"P0560": {
+"t": "Tensión del sistema fuera de rango",
+"s": "electrical",
+"sev": 3,
+"next": "Revisa batería, bornes y alternador.",
+"causes": [
+"Batería débil",
+"Alternador",
+"Bornes sulfatados"
+]
+},
+"P0562": {
+"t": "Tensión del sistema baja",
+"s": "electrical",
+"sev": 3,
+"next": "Revisa la carga del alternador y la batería hoy.",
+"causes": [
+"Alternador que no carga",
+"Batería agotada",
+"Correa floja"
+]
+},
+"P0563": {
+"t": "Tensión del sistema alta",
+"s": "electrical",
+"sev": 3,
+"next": "Haz revisar el regulador del alternador.",
+"causes": [
+"Regulador de voltaje dañado"
+]
+},
+"P0600": {
+"t": "Falla de comunicación interna del computador",
+"s": "engine",
+"sev": 3,
+"next": "Haz revisar el computador del motor y sus masas.",
+"causes": [
+"Masa del computador",
+"Computador dañado"
+]
+},
+"P0700": {
+"t": "Falla en el sistema de la transmisión automática",
+"s": "engine",
+"sev": 3,
+"next": "La transmisión registró una falla; haz leer sus códigos en un taller.",
+"causes": [
+"Falla en la caja automática",
+"Solenoides",
+"Nivel de aceite"
+]
+},
+"P1135": {
+"t": "Falla en el calentador de la sonda aire/combustible (Toyota)",
+"s": "emissions",
+"sev": 2,
+"next": "Revisa el calentador de la sonda A/F y su fusible.",
+"causes": [
+"Calentador de la sonda A/F",
+"Fusible",
+"Cableado"
+]
+},
+"P1300": {
+"t": "Falla en el circuito de la bobina de encendido (Toyota)",
+"s": "engine",
+"sev": 3,
+"next": "Haz revisar la bobina y el encendedor.",
+"causes": [
+"Bobina",
+"Encendedor (igniter)",
+"Cableado"
+]
+},
+"P1346": {
+"t": "Desfase del árbol de levas (Toyota VVT)",
+"s": "engine",
+"sev": 3,
+"next": "Revisa el nivel de aceite y la distribución.",
+"causes": [
+"Aceite bajo o sucio",
+"Distribución desfasada",
+"Válvula VVT"
+]
+},
+"P1349": {
+"t": "Falla en el sistema de distribución variable VVT-i (Toyota)",
+"s": "engine",
+"sev": 3,
+"next": "Revisa nivel y estado del aceite y la válvula de control VVT.",
+"causes": [
+"Aceite sucio o bajo",
+"Válvula OCV del VVT",
+"Filtro de la OCV tapado"
+]
+},
+"P1656": {
+"t": "Falla en el circuito de la válvula de control de aceite VVT (Toyota)",
+"s": "engine",
+"sev": 3,
+"next": "Revisa la válvula OCV del VVT y su conector.",
+"causes": [
+"Válvula OCV",
+"Cableado"
+]
+},
+"P2195": {
+"t": "Sonda aire/combustible indica mezcla pobre (banco 1)",
+"s": "engine",
+"sev": 2,
+"next": "Busca fugas de vacío o de escape antes de cambiar la sonda.",
+"causes": [
+"Sonda A/F envejecida",
+"Fuga de vacío",
+"Fuga de escape"
+]
+},
+"P2196": {
+"t": "Sonda aire/combustible indica mezcla rica (banco 1)",
+"s": "engine",
+"sev": 2,
+"next": "Revisa inyectores y la sonda A/F.",
+"causes": [
+"Sonda A/F",
+"Inyector que gotea"
+]
+},
+"P2270": {
+"t": "Sonda lambda trasera indica pobre de forma permanente",
+"s": "emissions",
+"sev": 1,
+"next": "Revisa fugas de escape y la sonda trasera.",
+"causes": [
+"Fuga de escape",
+"Sonda trasera"
+]
+},
+"C0035": {
+"t": "Falla en el sensor de velocidad de rueda delantera izquierda",
+"s": "chassis",
+"sev": 3,
+"next": "El ABS puede quedar desactivado; frena con más distancia y hazlo revisar.",
+"causes": [
+"Sensor de rueda sucio o dañado",
+"Cableado"
+]
+},
+"C0040": {
+"t": "Falla en el sensor de velocidad de rueda delantera derecha",
+"s": "chassis",
+"sev": 3,
+"next": "El ABS puede quedar desactivado; hazlo revisar pronto.",
+"causes": [
+"Sensor de rueda",
+"Cableado"
+]
+},
+"B0001": {
+"t": "Falla en el circuito del airbag del conductor",
+"s": "body",
+"sev": 3,
+"next": "El airbag puede no funcionar; hazlo revisar en un taller especializado.",
+"causes": [
+"Cinta del volante (clock spring)",
+"Conector del airbag"
+]
+},
+"U0100": {
+"t": "Se perdió la comunicación con el computador del motor",
+"s": "network",
+"sev": 3,
+"next": "Revisa batería, masas y el conector del computador.",
+"causes": [
+"Batería baja",
+"Masa del computador",
+"Red CAN dañada"
+]
+},
+"U0101": {
+"t": "Se perdió la comunicación con el computador de la transmisión",
+"s": "network",
+"sev": 3,
+"next": "Revisa conectores y la red de comunicación.",
+"causes": [
+"Conector",
+"Computador de la transmisión"
+]
+},
+"U0121": {
+"t": "Se perdió la comunicación con el módulo del ABS",
+"s": "network",
+"sev": 2,
+"next": "Revisa el fusible y el conector del ABS.",
+"causes": [
+"Fusible del ABS",
+"Conector"
+]
+},
+"U0155": {
+"t": "Se perdió la comunicación con el tablero",
+"s": "network",
+"sev": 2,
+"next": "Revisa el fusible y el conector del tablero.",
+"causes": [
+"Fusible",
+"Conector del tablero"
+]
+}
+},
+"ranges": [
+{
+"p": "P00",
+"s": "engine",
+"t": "Falla en el control de aire y combustible"
+},
+{
+"p": "P01",
+"s": "engine",
+"t": "Falla en la medición de aire y combustible"
+},
+{
+"p": "P02",
+"s": "engine",
+"t": "Falla en el circuito de inyección"
+},
+{
+"p": "P03",
+"s": "engine",
+"t": "Falla en el encendido o fallo de encendido"
+},
+{
+"p": "P04",
+"s": "emissions",
+"t": "Falla en el control de emisiones"
+},
+{
+"p": "P05",
+"s": "engine",
+"t": "Falla en velocidad, ralentí o entradas auxiliares"
+},
+{
+"p": "P06",
+"s": "engine",
+"t": "Falla en el computador o sus salidas"
+},
+{
+"p": "P07",
+"s": "engine",
+"t": "Falla en la transmisión"
+},
+{
+"p": "P08",
+"s": "engine",
+"t": "Falla en la transmisión"
+},
+{
+"p": "P09",
+"s": "engine",
+"t": "Falla en la transmisión"
+},
+{
+"p": "P1",
+"s": "engine",
+"t": "Código propio del fabricante (motor)"
+},
+{
+"p": "P2",
+"s": "engine",
+"t": "Falla en el control de aire, combustible o emisiones"
+},
+{
+"p": "P3",
+"s": "engine",
+"t": "Falla en el encendido o el combustible"
+},
+{
+"p": "C",
+"s": "chassis",
+"t": "Falla en el chasis (frenos, suspensión o dirección)"
+},
+{
+"p": "B",
+"s": "body",
+"t": "Falla en la carrocería (airbag, confort o iluminación)"
+},
+{
+"p": "U",
+"s": "network",
+"t": "Falla de comunicación entre computadores"
+}
+]
+}
