@@ -78,7 +78,7 @@ void ElmLink::scan() {
         Serial.printf("[elm]   %-20s %s  rssi=%d\n", d->getName().c_str(), d->getAddress().toString().c_str(),
                       d->getRSSI());
     }
-    Serial.println("[elm] Configura el nombre o la MAC desde la app (Ajustes > Adaptador OBD).");
+    Serial.println("[elm] Configura el nombre o la MAC desde la app (Más > Ajustes > ELM327).");
 }
 
 void ElmLink::disconnect() {
