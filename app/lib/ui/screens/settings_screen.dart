@@ -16,6 +16,18 @@ import 'package:path_provider/path_provider.dart';
 import 'package:share_plus/share_plus.dart';
 import 'package:wakelock_plus/wakelock_plus.dart';
 
+/// Protocolos OBD (número ATSP del ELM327). 0 = búsqueda automática.
+const _obdProtocols = <int, String>{
+  0: 'Automático',
+  3: 'ISO 9141-2 (K-line)',
+  4: 'KWP2000 inicio lento (K-line)',
+  5: 'KWP2000 inicio rápido (K-line)',
+  6: 'CAN 11 bits 500 kbps',
+  7: 'CAN 29 bits 500 kbps',
+  8: 'CAN 11 bits 250 kbps',
+  9: 'CAN 29 bits 250 kbps',
+};
+
 const _simScenarios = [
   'Ralentí en frío',
   'Ciudad',
@@ -41,6 +53,7 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
   final _crit = TextEditingController();
   final _speed = TextEditingController();
   bool _buzzer = true;
+  int _proto = 0;
   int? _sim;
   double? _otaProgress;
 
@@ -60,6 +73,7 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
       _crit.text = await db.getSetting('temp_crit_c') ?? '105';
       _speed.text = await db.getSetting('speed_limit_kmh') ?? '100';
       _buzzer = (await db.getSetting('buzzer') ?? 'true') == 'true';
+      _proto = int.tryParse(await db.getSetting('obd_proto') ?? '') ?? 0;
       if (mounted) setState(() {});
     }
   }
@@ -86,6 +100,7 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
       if (int.tryParse(c.text) != null) await db.setSetting(k, c.text);
     }
     await db.setSetting('buzzer', '$_buzzer');
+    await db.setSetting('obd_proto', '$_proto');
     await ref.read(linkProvider.notifier).reloadOverrides();
     final client = ref.read(linkProvider).client;
     if (client == null) return;
@@ -278,6 +293,21 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
                     controller: _elmPin,
                     decoration: InputDecoration(labelText: l.settingsElmPin, isDense: true),
                     keyboardType: TextInputType.number,
+                  ),
+                  const SizedBox(height: 12),
+                  DropdownButtonFormField<int>(
+                    initialValue: _proto,
+                    isExpanded: true,
+                    decoration: InputDecoration(
+                      labelText: l.settingsObdProtocol,
+                      helperText: l.settingsObdProtocolHelp,
+                      helperMaxLines: 4,
+                      isDense: true,
+                    ),
+                    items: [
+                      for (final e in _obdProtocols.entries) DropdownMenuItem(value: e.key, child: Text(e.value)),
+                    ],
+                    onChanged: (v) => setState(() => _proto = v ?? 0),
                   ),
                 ],
               ),

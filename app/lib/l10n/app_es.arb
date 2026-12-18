@@ -212,5 +212,7 @@
   "notConnected": "Conecta el equipo para hacer esto.",
   "notifChannel": "Alertas del vehículo",
   "bgTitle": "LogBox conectado",
-  "bgText": "Registrando datos del vehículo"
+  "bgText": "Registrando datos del vehículo",
+  "settingsObdProtocol": "Protocolo OBD",
+  "settingsObdProtocolHelp": "Automático detecta y guarda el protocolo. Si el panel muestra «Motor apagado» con el motor en marcha, elige el de tu vehículo (RAV4 anteriores a 2008: ISO 9141-2 o KWP2000)."
 }

@@ -1074,6 +1074,18 @@ abstract class AppLocalizations {
   /// In es, this message translates to:
   /// **'Registrando datos del vehículo'**
   String get bgText;
+
+  /// No description provided for @settingsObdProtocol.
+  ///
+  /// In es, this message translates to:
+  /// **'Protocolo OBD'**
+  String get settingsObdProtocol;
+
+  /// No description provided for @settingsObdProtocolHelp.
+  ///
+  /// In es, this message translates to:
+  /// **'Automático detecta y guarda el protocolo. Si el panel muestra «Motor apagado» con el motor en marcha, elige el de tu vehículo (RAV4 anteriores a 2008: ISO 9141-2 o KWP2000).'**
+  String get settingsObdProtocolHelp;
 }
 
 class _AppLocalizationsDelegate extends LocalizationsDelegate<AppLocalizations> {

@@ -518,4 +518,11 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get bgText => 'Registrando datos del vehículo';
+
+  @override
+  String get settingsObdProtocol => 'Protocolo OBD';
+
+  @override
+  String get settingsObdProtocolHelp =>
+      'Automático detecta y guarda el protocolo. Si el panel muestra «Motor apagado» con el motor en marcha, elige el de tu vehículo (RAV4 anteriores a 2008: ISO 9141-2 o KWP2000).';
 }

@@ -216,6 +216,8 @@ Future<DeviceConfig> configFromSettings(AppDatabase db) async {
   if (mac != null) c.elmMac = mac;
   if (pin != null && pin.isNotEmpty) c.elmPin = pin;
   int? i(String? s) => s == null ? null : int.tryParse(s);
+  final proto = i(await db.getSetting('obd_proto'));
+  if (proto != null) c.obdProto = proto;
   final warn = i(await db.getSetting('temp_warn_c'));
   final crit = i(await db.getSetting('temp_crit_c'));
   final speed = i(await db.getSetting('speed_limit_kmh'));
