@@ -146,6 +146,7 @@ message DeviceConfig {
   optional uint32 speed_limit_kmh = 7;
   optional uint32 log_interval_ms = 8;
   optional bool buzzer = 9;
+  optional uint32 sim_scenario = 10;   // solo firmware esp32dev-sim (§8.1)
 }
 
 // Payload de OTA_BEGIN.

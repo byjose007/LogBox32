@@ -135,6 +135,7 @@ constexpr double R019_hold_s = 600;
 constexpr double harshAccelKmhps = 10;
 constexpr double harshBrakeKmhps = -12;
 constexpr double eventGapS = 3;
+constexpr double idleFreeS = 180;
 constexpr double tripStartRpm = 400;
 constexpr double tripEndStoppedS = 60;
 }  // namespace rules

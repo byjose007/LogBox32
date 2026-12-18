@@ -67,6 +67,7 @@ def gen_cpp(signals: dict, rules: dict) -> str:
     out += [f"constexpr double harshAccelKmhps = {num(ds['harsh_accel_kmhps'])};",
             f"constexpr double harshBrakeKmhps = {num(ds['harsh_brake_kmhps'])};",
             f"constexpr double eventGapS = {num(ds['event_gap_s'])};",
+            f"constexpr double idleFreeS = {num(ds['idle_free_s'])};",
             f"constexpr double tripStartRpm = {num(rules['trip']['start_rpm'])};",
             f"constexpr double tripEndStoppedS = {num(rules['trip']['end_stopped_s'])};",
             "}  // namespace rules", "", "}  // namespace lb", ""]

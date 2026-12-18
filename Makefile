@@ -11,7 +11,7 @@ setup:
 
 gen:
 	$(PY) tools/codegen/gen.py
-	protoc -Icontract/proto --dart_out=app/lib/contract/proto contract/proto/logbox.proto
+	PATH="$$PATH:$$HOME/.pub-cache/bin" protoc -Icontract/proto --dart_out=app/lib/contract/proto contract/proto/logbox.proto
 	cd app && dart format lib/contract >/dev/null
 
 gen-check: gen
