@@ -1,0 +1,216 @@
+{
+  "@@locale": "es",
+  "appTitle": "LogBox",
+  "navHome": "Inicio",
+  "navLive": "En vivo",
+  "navTrips": "Viajes",
+  "navHealth": "Salud",
+  "navMore": "Más",
+  "welcomeTitle": "Bienvenido a LogBox",
+  "welcomeBody": "LogBox lee los datos de tu vehículo a través del equipo conectado al puerto OBD y te avisa cuando algo no va bien. Solo lee: nunca modifica nada en el vehículo.",
+  "permBluetooth": "Bluetooth",
+  "permBluetoothWhy": "Para hablar con el equipo LogBox.",
+  "permLocation": "Ubicación",
+  "permLocationWhy": "Para dibujar la ruta de tus viajes, también en segundo plano.",
+  "permNotifications": "Notificaciones",
+  "permNotificationsWhy": "Para avisarte de alertas aunque no tengas la app abierta.",
+  "grant": "Permitir",
+  "granted": "Concedido",
+  "continueLabel": "Continuar",
+  "skip": "Omitir",
+  "cancel": "Cancelar",
+  "save": "Guardar",
+  "delete": "Borrar",
+  "close": "Cerrar",
+  "retry": "Reintentar",
+  "edit": "Editar",
+  "add": "Añadir",
+  "pairTitle": "Vincular equipo",
+  "pairScanning": "Buscando equipos LogBox cercanos…",
+  "pairNone": "No se encontró ningún equipo. Comprueba que el equipo tiene corriente y está cerca.",
+  "pairPasskeyHint": "Al conectar, el teléfono pedirá una clave de 6 dígitos: es la que muestra el equipo por el puerto serie en el primer arranque (o la etiqueta del equipo).",
+  "pairConnect": "Conectar",
+  "pairDemo": "Probar sin equipo (demostración)",
+  "pairScanAgain": "Buscar de nuevo",
+  "vehicleTitle": "Tu vehículo",
+  "vehicleName": "Nombre",
+  "vehicleMake": "Marca",
+  "vehicleModel": "Modelo",
+  "vehicleYear": "Año",
+  "vehicleOdometer": "Kilometraje actual (km)",
+  "vehicleTank": "Capacidad del tanque (L)",
+  "vehicleFuelPrice": "Precio del combustible (USD/galón)",
+  "linkConnected": "Conectado",
+  "linkConnecting": "Conectando…",
+  "linkDisconnected": "Sin conexión",
+  "linkDemo": "Demostración",
+  "elmOk": "ELM327 conectado",
+  "elmMissing": "El equipo no encuentra el ELM327",
+  "ecuAsleep": "Motor apagado",
+  "homeHealth": "Salud del vehículo",
+  "homeAlerts": "Alertas activas",
+  "homeNoAlerts": "Sin alertas. Todo en orden.",
+  "homeLastTrip": "Último viaje",
+  "homeNoTrips": "Aún no hay viajes.",
+  "homeDtcs": "Códigos de avería",
+  "homeMaintenance": "Mantenimiento próximo",
+  "liveNoData": "Esperando datos del vehículo…",
+  "liveTripFuel": "Consumo del viaje",
+  "liveUpdated": "Actualizado {time}",
+  "@liveUpdated": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "tripsTitle": "Viajes",
+  "tripScore": "Puntuación",
+  "tripDistance": "Distancia",
+  "tripDuration": "Duración",
+  "tripMaxSpeed": "Velocidad máx.",
+  "tripFuel": "Combustible",
+  "tripIdle": "Ralentí",
+  "tripMaxCoolant": "Temp. máx.",
+  "tripInProgress": "En curso",
+  "tripHarshAccel": "Acelerones",
+  "tripHarshBrake": "Frenadas bruscas",
+  "tripColdRpm": "Acelerones en frío",
+  "tripOverspeed": "Min. sobre el límite",
+  "tripIdleOver": "Min. de ralentí de más",
+  "tripNoRoute": "Sin ruta GPS para este viaje.",
+  "tripCost": "Costo aprox.",
+  "healthTitle": "Salud por sistemas",
+  "healthScore": "Puntuación",
+  "healthNoData": "Sin datos",
+  "healthOk": "Bien",
+  "healthWatch": "Vigilar",
+  "healthBad": "Revisar",
+  "dtcTitle": "Códigos de avería",
+  "dtcRead": "Leer códigos",
+  "dtcClear": "Borrar códigos",
+  "dtcNone": "No hay códigos de avería.",
+  "dtcMilOn": "Testigo de avería encendido",
+  "dtcPending": "Pendiente",
+  "dtcStored": "Confirmado",
+  "dtcPermanent": "Permanente",
+  "dtcCauses": "Causas frecuentes",
+  "dtcNext": "Qué hacer",
+  "dtcFreeze": "Datos al detectarse",
+  "dtcHistory": "Historial",
+  "dtcClearConfirm": "Borrar los códigos apaga el testigo y reinicia los monitores de emisiones. Si la causa sigue, volverán a aparecer. Hazlo con el motor apagado y el contacto puesto. ¿Continuar?",
+  "dtcCleared": "Códigos borrados",
+  "readinessTitle": "Monitores de emisiones",
+  "alertsTitle": "Alertas",
+  "alertsOpen": "Activas",
+  "alertsHistory": "Historial",
+  "alertMeaning": "Qué significa",
+  "alertAction": "Qué hacer",
+  "alertCanDrive": "¿Puedo conducir?",
+  "alertSourceDevice": "Detectada por el equipo",
+  "alertSourceApp": "Detectada por la app",
+  "maintTitle": "Mantenimiento",
+  "maintDone": "Marcar como hecho",
+  "maintKmLeft": "{km} km restantes",
+  "@maintKmLeft": {
+    "placeholders": {
+      "km": {
+        "type": "String"
+      }
+    }
+  },
+  "maintDaysLeft": "{days} días",
+  "@maintDaysLeft": {
+    "placeholders": {
+      "days": {
+        "type": "String"
+      }
+    }
+  },
+  "maintOverdue": "Vencido",
+  "maintDueSoon": "Pronto",
+  "maintOk": "Al día",
+  "maintUnknown": "Sin registro",
+  "maintCost": "Costo (USD)",
+  "maintNotes": "Notas",
+  "taskOil": "Cambio de aceite y filtro",
+  "taskAirFilter": "Filtro de aire",
+  "taskSparkPlugs": "Bujías",
+  "taskCoolant": "Refrigerante",
+  "taskBrakes": "Frenos",
+  "taskTimingBelt": "Banda de distribución",
+  "costsTitle": "Combustible y gastos",
+  "fuelAdd": "Registrar tanqueo",
+  "fuelLiters": "Litros",
+  "fuelGallons": "Galones",
+  "fuelTotal": "Total pagado (USD)",
+  "fuelFull": "Tanque lleno",
+  "fuelOdometer": "Kilometraje",
+  "fuelK": "Factor de calibración: {k}",
+  "@fuelK": {
+    "placeholders": {
+      "k": {
+        "type": "String"
+      }
+    }
+  },
+  "fuelKmPerGal": "km/galón",
+  "fuelMonth": "Este mes",
+  "fuelCalibrated": "Calibración actualizada",
+  "moreTitle": "Más",
+  "settingsTitle": "Ajustes",
+  "settingsDevice": "Equipo",
+  "settingsElm": "ELM327",
+  "settingsElmName": "Nombre Bluetooth del ELM327",
+  "settingsElmMac": "MAC del ELM327 (opcional)",
+  "settingsElmPin": "PIN del ELM327",
+  "settingsThresholds": "Umbrales",
+  "settingsTempWarn": "Temperatura de aviso (°C)",
+  "settingsTempCrit": "Temperatura crítica (°C)",
+  "settingsSpeedLimit": "Límite de velocidad (km/h)",
+  "settingsBuzzer": "Zumbador del equipo",
+  "settingsSim": "Escenario del simulador",
+  "settingsSend": "Enviar al equipo",
+  "settingsSent": "Configuración enviada",
+  "settingsFirmware": "Actualizar firmware",
+  "settingsForget": "Olvidar equipo",
+  "settingsForgetConfirm": "Se desconectará y tendrás que vincularlo de nuevo. En iPhone, borra también «LogBox» en Ajustes → Bluetooth.",
+  "settingsReboot": "Reiniciar equipo",
+  "settingsSync": "Descargar registro",
+  "settingsSynced": "{n} registros descargados",
+  "@settingsSynced": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsInfo": "Información",
+  "settingsFw": "Firmware",
+  "settingsProtocol": "Protocolo OBD",
+  "settingsExport": "Exportar datos (CSV)",
+  "otaPick": "Elegir archivo .lbfw",
+  "otaInvalid": "Archivo de firmware no válido",
+  "otaProgress": "Enviando… {pct} %",
+  "@otaProgress": {
+    "placeholders": {
+      "pct": {
+        "type": "String"
+      }
+    }
+  },
+  "otaDone": "Firmware enviado. El equipo se reiniciará y confirmará la versión.",
+  "otaWarning": "No apagues el vehículo ni te alejes del equipo durante la actualización.",
+  "errorGeneric": "Algo salió mal: {msg}",
+  "@errorGeneric": {
+    "placeholders": {
+      "msg": {
+        "type": "String"
+      }
+    }
+  },
+  "notConnected": "Conecta el equipo para hacer esto.",
+  "notifChannel": "Alertas del vehículo",
+  "bgTitle": "LogBox conectado",
+  "bgText": "Registrando datos del vehículo"
+}
